@@ -1,0 +1,73 @@
+{
+  "name": "swc-icon-unify",
+  "author": "宇哥 & Doubao",
+  "version": "1.10.1",
+  "minAppVersion": "3.0.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "browser-desktop"
+  ],
+  "displayName": {
+    "default": "Icon Unify",
+    "zh_CN": "图标统一"
+  },
+  "description": {
+    "default": "One clean icon language for SiYuan: replace other plugins’ and SiYuan’s native top bar / dock icons in one click. 88 hand-crafted icons × 7 packs (line / solid / duotone / pixel / hand-drawn / solid hand-drawn / no-line hand-drawn), from minimal line icons to two-tone hand-drawn sets; three line styles, automatic matching for newly installed plugins, per-item picker and skip, light & dark themes, live apply and non-destructive restore.",
+    "zh_CN": "给思源换上一套统一的图标语言：一键替换其他插件与思源原生顶栏、Dock 图标，88 枚图标 × 7 套素材（线性 / 面性 / 双色 / 像素 / 手绘 / 实心手绘 / 无描线），从极简线性到双色手绘随心切换；线性含纤细 / 标准 / 粗实三档，自动识别新装插件，支持逐项指定与跳过，适配深浅主题，改动即时生效、随时一键还原。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "keywords": [
+    "图标",
+    "顶栏",
+    "Dock",
+    "系统图标",
+    "美化",
+    "统一风格",
+    "icon",
+    "unify",
+    "native",
+    "面性",
+    "实心",
+    "图标素材",
+    "solid",
+    "双色",
+    "duotone",
+    "像素",
+    "pixel",
+    "手绘",
+    "hand-drawn",
+    "彩色",
+    "colored",
+    "crayon",
+    "实心手绘",
+    "solid hand-drawn",
+    "无描线",
+    "no-line",
+    "邮件",
+    "mail",
+    "消息",
+    "message",
+    "成员",
+    "users",
+    "下载",
+    "download",
+    "上传",
+    "upload",
+    "删除",
+    "trash",
+    "编辑",
+    "edit",
+    "购物车",
+    "cart",
+    "礼物",
+    "gift",
+    "指南针",
+    "compass"
+  ]
+}

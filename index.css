@@ -1,0 +1,910 @@
+/* ================================================================== *
+ * 图标统一 · swc-icon-unify
+ * 设置面板与图标选择器：极简黑白，浅色 / 深色两套变量
+ * ================================================================== */
+
+.swc-iu,
+.swc-iu-picker {
+    --iu-bg: #ffffff;
+    --iu-fg: #111113;
+    --iu-fg2: #4b4b52;
+    --iu-mut: #8a8a93;
+    --iu-line: #e5e5e8;
+    --iu-line2: #cdcdd3;
+    --iu-soft: #f5f5f6;
+    --iu-soft2: #e9e9ec;
+    /* 按钮补色对齐光影图库（swc-gallery）的极简黑白按钮变量 */
+    --iu-pill: #f3f4f6;
+    --iu-pill-hov: rgba(0, 0, 0, 0.045);
+    --iu-pill-on: #e2e3e6;
+    --iu-pill-div: rgba(0, 0, 0, 0.075);
+    --iu-glass: rgba(0, 0, 0, 0.04);
+    --iu-glass2: rgba(0, 0, 0, 0.07);
+    --iu-inv: #111112;
+    --iu-on-inv: #ffffff;
+    --iu-shadow: 0 18px 48px rgba(0, 0, 0, 0.18), 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+html[data-theme-mode="dark"] .swc-iu,
+html[data-theme-mode="dark"] .swc-iu-picker {
+    --iu-bg: #17171a;
+    --iu-fg: #f2f2f4;
+    --iu-fg2: #b9b9c2;
+    --iu-mut: #84848e;
+    --iu-line: #2c2c31;
+    --iu-line2: #42424a;
+    --iu-soft: #202024;
+    --iu-soft2: #2a2a30;
+    --iu-pill: #3c4246;
+    --iu-pill-hov: rgba(255, 255, 255, 0.07);
+    --iu-pill-on: #52595f;
+    --iu-pill-div: rgba(255, 255, 255, 0.11);
+    --iu-glass: rgba(255, 255, 255, 0.055);
+    --iu-glass2: rgba(255, 255, 255, 0.1);
+    --iu-inv: #fafafa;
+    --iu-on-inv: #2f3437;
+    --iu-shadow: 0 20px 56px rgba(0, 0, 0, 0.6), 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- 基础重置（:where 零优先级，后续类规则可覆盖） ---------- */
+.swc-iu,
+.swc-iu-picker {
+    color: var(--iu-fg);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+}
+
+.swc-iu *,
+.swc-iu-picker * {
+    box-sizing: border-box;
+}
+
+.swc-iu :where(button),
+.swc-iu-picker :where(button) {
+    -webkit-appearance: none;
+    appearance: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    cursor: pointer;
+    box-shadow: none;
+    border-radius: 0;
+    min-height: 0;
+    text-shadow: none;
+}
+
+.swc-iu :where(input) {
+    -webkit-appearance: none;
+    appearance: none;
+    box-shadow: none;
+    margin: 0;
+    font-family: inherit;
+}
+
+/* ================================================================== *
+ * 对顶栏 / Dock 图标按钮的叠加替换（原 DOM 保留，仅隐藏并叠加我们的 svg）
+ * ================================================================== */
+
+.swc-iu-el > :not(svg[data-iu-svg]) {
+    display: none !important;
+}
+
+.toolbar__item.swc-iu-el > svg[data-iu-svg] {
+    width: 15.5px;
+    height: 15.5px;
+    flex: 0 0 auto;
+    pointer-events: none;
+}
+
+.dock__item.swc-iu-el > svg[data-iu-svg] {
+    width: 17.5px;
+    height: 16px;
+    flex: 0 0 auto;
+    pointer-events: none;
+}
+
+/* ================================================================== *
+ * 设置面板
+ * ================================================================== */
+
+.swc-iu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 4px;
+}
+
+/* ---------- 总开关 ---------- */
+.swc-iu-master {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 16px;
+    border: 1px solid var(--iu-line);
+    border-radius: 14px;
+    background: var(--iu-bg);
+}
+
+.swc-iu-master__txt {
+    flex: 1;
+    min-width: 0;
+}
+
+.swc-iu-master__t {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.swc-iu-master__s {
+    margin-top: 2px;
+    font-size: 12px;
+    color: var(--iu-mut);
+}
+
+.swc-iu-sw {
+    position: relative;
+    flex-shrink: 0;
+    width: 38px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--iu-pill-on);
+    transition: background-color 0.18s ease;
+}
+
+.swc-iu-sw i {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+    transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.swc-iu-sw.is-on {
+    background: var(--iu-inv);
+}
+
+.swc-iu-sw.is-on i {
+    transform: translateX(16px);
+    background: var(--iu-on-inv);
+}
+
+.swc-iu-sw:focus-visible {
+    outline: 2px solid var(--iu-fg);
+    outline-offset: 2px;
+}
+
+/* ---------- 两张设置卡 ---------- */
+.swc-iu-cards {
+    display: grid;
+    grid-template-columns: 1fr 1.12fr;
+    gap: 10px;
+    transition: opacity 0.18s ease;
+}
+
+.swc-iu-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--iu-line);
+    border-radius: 14px;
+    padding: 12px 14px 13px;
+    background: var(--iu-bg);
+    min-width: 0;
+}
+
+.swc-iu-card__h {
+    margin-bottom: 9px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--iu-mut);
+}
+
+.swc-iu-card__b {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ---------- 胶囊分组按钮：对齐光影图库 .gx-seg / .gx-pill ---------- */
+.swc-iu-pillgroup,
+.swc-iu-seg {
+    display: inline-flex;
+    align-items: center;
+    height: 38px;
+    padding: 3px;
+    gap: 2px;
+    border-radius: 999px;
+    background: var(--iu-pill);
+    border: 0;
+    flex: none;
+}
+
+.swc-iu-pillgroup > button,
+.swc-iu-seg > button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 0;
+    background: transparent;
+    color: var(--iu-fg2);
+    font-size: 12.5px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+/* 组内按钮之间的细分隔线（选中项两侧隐藏） */
+.swc-iu-pillgroup > button + button::before,
+.swc-iu-seg > button + button::before {
+    content: "";
+    position: absolute;
+    left: -2px;
+    top: 50%;
+    width: 1px;
+    height: 16px;
+    transform: translateY(-50%);
+    background: var(--iu-pill-div);
+    pointer-events: none;
+}
+
+.swc-iu-pillgroup > button:hover,
+.swc-iu-seg > button:hover {
+    background: var(--iu-pill-hov);
+    color: var(--iu-fg);
+}
+
+.swc-iu-pillgroup > button:active,
+.swc-iu-seg > button:active {
+    transform: scale(0.94);
+}
+
+.swc-iu-pillgroup > button.is-on,
+.swc-iu-seg > button.is-on {
+    background: var(--iu-pill-on);
+    color: var(--iu-fg);
+    border: 0;
+}
+
+.swc-iu-pillgroup > button.is-on::before,
+.swc-iu-pillgroup > button.is-on + button::before,
+.swc-iu-seg > button.is-on::before,
+.swc-iu-seg > button.is-on + button::before {
+    opacity: 0;
+}
+
+.swc-iu-pillgroup > button:focus-visible,
+.swc-iu-seg > button:focus-visible {
+    outline: 2px solid var(--iu-fg);
+    outline-offset: 2px;
+}
+
+.swc-iu-field {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.swc-iu-lab {
+    flex-shrink: 0;
+    width: 28px;
+    font-size: 12px;
+    color: var(--iu-mut);
+}
+
+/* ---------- 列表头 ---------- */
+.swc-iu-listhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 2px 0;
+    transition: opacity 0.18s ease;
+}
+
+.swc-iu-listhead__t {
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.swc-iu-cnt {
+    margin-left: 8px;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--iu-mut);
+}
+
+.swc-iu-searchwrap {
+    position: relative;
+    width: 212px;
+    flex-shrink: 0;
+}
+
+.swc-iu-searchicon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    width: 13px;
+    height: 13px;
+    margin-top: -6.5px;
+    color: var(--iu-mut);
+    pointer-events: none;
+}
+
+.swc-iu .swc-iu-search {
+    display: block;
+    width: 100%;
+    height: 30px;
+    padding: 0 10px 0 29px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    background: var(--iu-soft);
+    color: var(--iu-fg);
+    font-size: 12.5px;
+    outline: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.swc-iu .swc-iu-search::placeholder {
+    color: var(--iu-mut);
+}
+
+.swc-iu .swc-iu-search:focus {
+    border-color: var(--iu-fg);
+    background: var(--iu-bg);
+}
+
+/* ---------- 插件列表 ---------- */
+.swc-iu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 398px;
+    overflow-y: auto;
+    padding: 2px 6px 2px 0;
+    margin-right: -6px;
+    transition: opacity 0.18s ease;
+}
+
+.swc-iu-list::-webkit-scrollbar,
+.swc-iu-pg::-webkit-scrollbar {
+    width: 6px;
+}
+
+.swc-iu-list::-webkit-scrollbar-thumb,
+.swc-iu-pg::-webkit-scrollbar-thumb {
+    border-radius: 3px;
+    background: var(--iu-line2);
+}
+
+.swc-iu-list::-webkit-scrollbar-track,
+.swc-iu-pg::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.swc-iu-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px 8px 12px;
+    border: 1px solid var(--iu-line);
+    border-radius: 12px;
+    background: var(--iu-bg);
+    transition: border-color 0.15s ease;
+}
+
+.swc-iu-row:hover {
+    border-color: var(--iu-line2);
+}
+
+.swc-iu-group {
+    margin: 6px 4px 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--iu-line);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--iu-mut);
+}
+
+.swc-iu-row.is-excluded .swc-iu-pv,
+.swc-iu-row.is-excluded .swc-iu-meta,
+.swc-iu-row.is-excluded .swc-iu-surf,
+.swc-iu-row.is-excluded .swc-iu-mode {
+    opacity: 0.45;
+}
+
+.swc-iu-check {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    border: 1.5px solid var(--iu-line2);
+    background: var(--iu-bg);
+    color: transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.swc-iu-check svg {
+    width: 12px;
+    height: 12px;
+    opacity: 0;
+    transition: opacity 0.12s ease;
+}
+
+.swc-iu-check:hover {
+    border-color: var(--iu-fg);
+}
+
+.swc-iu-check[aria-checked="true"] {
+    background: var(--iu-inv);
+    border-color: var(--iu-inv);
+    color: var(--iu-on-inv);
+}
+
+.swc-iu-check[aria-checked="true"] svg {
+    opacity: 1;
+}
+
+.swc-iu-check:focus-visible {
+    outline: 2px solid var(--iu-fg);
+    outline-offset: 2px;
+}
+
+.swc-iu-pv {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: var(--iu-soft);
+    color: var(--iu-fg);
+    transition: opacity 0.15s ease;
+}
+
+.swc-iu-pv svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+.swc-iu-meta {
+    flex: 1;
+    min-width: 0;
+    transition: opacity 0.15s ease;
+}
+
+.swc-iu-nm {
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.swc-iu-sub {
+    margin-top: 1px;
+    font-size: 11px;
+    color: var(--iu-mut);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.swc-iu-surf {
+    flex-shrink: 0;
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: var(--iu-soft);
+    font-size: 11px;
+    color: var(--iu-fg2);
+    white-space: nowrap;
+    transition: opacity 0.15s ease;
+}
+
+.swc-iu-mode {
+    flex-shrink: 0;
+    font-size: 11px;
+    color: var(--iu-mut);
+    white-space: nowrap;
+    transition: opacity 0.15s ease;
+}
+
+.swc-iu-mode::before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-right: 4px;
+    border-radius: 50%;
+    background: currentColor;
+    vertical-align: 1.5px;
+}
+
+.swc-iu-mode.is-custom {
+    color: var(--iu-fg);
+    font-weight: 600;
+}
+
+/* 行内操作按钮：对齐光影图库 .gx-btn（玻璃底 + 发丝边 + 9px 圆角） */
+.swc-iu-pick {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    padding: 0 12px;
+    border-radius: 9px;
+    border: 1px solid var(--iu-line);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--iu-fg);
+    background: var(--iu-glass);
+    white-space: nowrap;
+    transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.swc-iu-pick:hover {
+    background: var(--iu-glass2);
+    border-color: var(--iu-line2);
+}
+
+.swc-iu-pick:active {
+    transform: scale(0.97);
+}
+
+.swc-iu-pick:focus-visible {
+    outline: 2px solid var(--iu-fg);
+    outline-offset: 2px;
+}
+
+.swc-iu-empty {
+    padding: 28px 0;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--iu-mut);
+}
+
+.swc-iu-foot {
+    font-size: 11.5px;
+    color: var(--iu-mut);
+    line-height: 1.55;
+    padding: 0 2px;
+    transition: opacity 0.18s ease;
+}
+
+/* 总开关关闭：其余设置整体退灰、不可点 */
+.swc-iu.is-off .swc-iu-cards,
+.swc-iu.is-off .swc-iu-listhead,
+.swc-iu.is-off .swc-iu-list,
+.swc-iu.is-off .swc-iu-foot {
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+/* ================================================================== *
+ * 图标选择器（挂在 body 上的全屏浮层）
+ * ================================================================== */
+
+.swc-iu-picker {
+    position: fixed;
+    inset: 0;
+    z-index: 10080;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.swc-iu-picker__mask {
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 12, 15, 0.4);
+}
+
+.swc-iu-picker__box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: min(688px, calc(100vw - 48px));
+    max-height: min(86vh, 760px);
+    border-radius: 18px;
+    border: 1px solid var(--iu-line);
+    background: var(--iu-bg);
+    box-shadow: var(--iu-shadow);
+    overflow: hidden;
+    animation: swc-iu-pop 0.16s ease-out;
+}
+
+@keyframes swc-iu-pop {
+    from {
+        opacity: 0;
+        transform: translateY(6px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.swc-iu-picker__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px 20px 12px;
+}
+
+.swc-iu-picker__t {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.swc-iu-picker__s {
+    margin-top: 3px;
+    font-size: 12px;
+    color: var(--iu-mut);
+}
+
+.swc-iu-x {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: var(--iu-fg2);
+    transition: background-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.swc-iu-x svg {
+    width: 14px;
+    height: 14px;
+}
+
+.swc-iu-x:hover {
+    background: var(--iu-pill-hov);
+    color: var(--iu-fg);
+}
+
+.swc-iu-x:active {
+    transform: scale(0.94);
+}
+
+.swc-iu-picker__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 20px 12px;
+}
+
+.swc-iu-auto {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 0 14px;
+    border-radius: 9px;
+    border: 1px solid var(--iu-line);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--iu-fg);
+    background: var(--iu-glass);
+    transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease, opacity 0.15s ease;
+}
+
+.swc-iu-auto:hover {
+    background: var(--iu-glass2);
+    border-color: var(--iu-line2);
+}
+
+.swc-iu-auto:active {
+    transform: scale(0.97);
+}
+
+.swc-iu-auto[disabled] {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.swc-iu-picker__cur {
+    font-size: 12px;
+    color: var(--iu-mut);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.swc-iu-pg {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-content: start;
+    gap: 6px;
+    padding: 4px 16px 16px 20px;
+    margin-right: 4px;
+    overflow-y: auto;
+}
+
+.swc-iu-ic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 8px 2px 6px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    color: var(--iu-fg);
+    /* 思源里 button 的全局行高/溢出规则会把带 overflow:hidden 的文本标签拦腰裁掉：
+       这里显式写死行高、不裁剪自身，保证文字完整显示 */
+    height: auto;
+    line-height: 1.4;
+    overflow: visible;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.swc-iu-ic:active {
+    transform: scale(0.95);
+}
+
+.swc-iu-ic svg {
+    flex: 0 0 auto;
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+.swc-iu-ic span {
+    display: block;
+    flex: 0 0 auto;
+    height: 16px;
+    max-width: 100%;
+    font-size: 11px;
+    line-height: 16px;
+    color: var(--iu-mut);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: color 0.14s ease;
+}
+
+.swc-iu-ic:hover {
+    background: var(--iu-glass);
+    border-color: var(--iu-line);
+}
+
+.swc-iu-ic.is-on {
+    background: var(--iu-inv);
+    border-color: var(--iu-inv);
+    color: var(--iu-on-inv);
+}
+
+.swc-iu-ic.is-on span {
+    color: inherit;
+    opacity: 0.78;
+}
+
+.swc-iu-ic:focus-visible {
+    outline: 2px solid var(--iu-fg);
+    outline-offset: 1px;
+}
+
+/* 窄窗口下设置卡改为单列 */
+@media (max-width: 620px) {
+    .swc-iu-cards {
+        grid-template-columns: 1fr;
+    }
+    .swc-iu-pg {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+/* ---------- 图标风格预设（三选一：纤细 / 标准 / 粗实） ---------- */
+.swc-iu-stylegroup {
+    width: 100%;
+    justify-content: space-between;
+}
+
+.swc-iu-pillgroup.swc-iu-stylegroup > button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 4px;
+    font-size: 12.5px;
+}
+
+.swc-iu-pillgroup.swc-iu-stylegroup > button + button::before {
+    height: 15px;
+}
+
+/* 风格卡只有一行选项，垂直居中对齐左侧两张卡 */
+.swc-iu-stylecard .swc-iu-card__b {
+    flex: 1;
+    align-content: center;
+}
+
+/* ---------- 图标素材（七套素材横排整行，独立卡片条，不挤在左卡里） ---------- */
+.swc-iu-packbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+    padding: 7px 14px;
+    border: 1px solid var(--iu-line);
+    border-radius: 14px;
+    background: var(--iu-bg);
+}
+
+.swc-iu-packbar .swc-iu-lab {
+    width: auto;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.swc-iu-packbar .swc-iu-seg {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 34px;
+    padding: 2px;
+    justify-content: space-between;
+}
+
+.swc-iu-packbar .swc-iu-seg > button {
+    flex: 1 1 auto;
+    height: 30px;
+    min-width: 0;
+    padding: 0 6px;
+    font-size: 12.5px;
+}
+
+@media (max-width: 560px) {
+    .swc-iu-packbar {
+        flex-wrap: wrap;
+        border-radius: 14px;
+    }
+    .swc-iu-packbar .swc-iu-seg {
+        flex-basis: 100%;
+    }
+    .swc-iu-packbar .swc-iu-seg > button {
+        padding: 0 2px;
+        font-size: 12px;
+    }
+}
+
+.swc-iu-hint {
+    margin-left: 7px;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--iu-mut);
+}
+
+.swc-iu.is-solid .swc-iu-stylecard {
+    opacity: 0.42;
+}
+
+.swc-iu.is-solid .swc-iu-stylecard .swc-iu-card__b {
+    pointer-events: none;
+}
