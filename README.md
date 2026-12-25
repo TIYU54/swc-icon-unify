@@ -151,6 +151,8 @@ Saved to `data/storage/petal/swc-icon-unify/swc-icon-unify.json` on first change
 
 ## Changelog
 
+- **v1.10.2**: icon picker polish — red dot on every icon already in use by another item (tooltip lists who uses it), "红点 = 已被其他项使用" legend in the subtitle; roomier picker grid (760px wide, taller tiles, more spacing) so labels never collide; new borderless 1600×900 showcase image (top brand header removed so it is not cropped in the marketplace); author renamed to 失焦
+
 - **v1.10.1**: refreshed the showcase — new 1600×1000 hero image in the same visual style as Lumen Gallery, rewritten intro and highlights, removed outdated screenshots (old main window, old six-style sheet, 68-icon picker)
 
 - **v1.10.0**: icon library expanded from 68 to 88 with 20 common icons: mail, message, users, download, upload, trash, edit, plus, close, info, alert, wifi, battery, cart, card, gift, clipboard, refresh, share, compass; all seven packs (line / solid / duotone / pixel / hand-drawn / solid hand-drawn / no-line hand-drawn) cover the new icons, the two colored hand-drawn packs get two-tone pairings for them, and auto-matching rules now cover mail, message, users, download, upload, trash, edit, cart, gift, wifi, battery and more
@@ -183,4 +185,4 @@ Saved to `data/storage/petal/swc-icon-unify/swc-icon-unify.json` on first change
 
 ## Author
 
-宇哥 & Doubao
+失焦

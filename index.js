@@ -1630,6 +1630,22 @@ class SwcIconUnify extends Plugin {
         const curKey = ov && ICONS[ov] ? ov : autoKey;
         const styleConf = { pack: this.conf.pack, stroke: this.conf.stroke, round: this.conf.round };
 
+        // 统计其他已启用目标正在使用的图标（自动匹配 + 自定义），用于在已使用的格子上标红点
+        const usedBy = new Map();
+        (this._targets || []).forEach((x) => {
+            if (!x || x.name === name || !this._isReplaced(x)) return;
+            const k = x.key || x.autoKey;
+            if (!k || !ICONS[k]) return;
+            if (!usedBy.has(k)) usedBy.set(k, []);
+            usedBy.get(k).push(String(x.disp || x.name));
+        });
+        const usedTip = (k) => {
+            const arr = usedBy.get(k);
+            if (!arr || !arr.length) return ICONS[k][0];
+            const names = arr.slice(0, 4).map((s) => esc(s)).join("、") + (arr.length > 4 ? ` 等 ${arr.length} 项` : "");
+            return `${ICONS[k][0]} · 已被 ${names} 使用`;
+        };
+
         const el = document.createElement("div");
         el.className = "swc-iu-picker";
         el.innerHTML = `
@@ -1638,7 +1654,7 @@ class SwcIconUnify extends Plugin {
                 <div class="swc-iu-picker__head">
                     <div>
                         <div class="swc-iu-picker__t">给「${esc(disp)}」选图标</div>
-                        <div class="swc-iu-picker__s">${PACK_LABEL[this.conf.pack] || PACK_LABEL.line} · 共 ${ICON_KEYS.length} 个${ov && ICONS[ov] ? " · 当前为自定义" : " · 当前为自动匹配"}</div>
+                        <div class="swc-iu-picker__s"><span>${PACK_LABEL[this.conf.pack] || PACK_LABEL.line} · 共 ${ICON_KEYS.length} 个${ov && ICONS[ov] ? " · 当前为自定义" : " · 当前为自动匹配"}</span><span class="swc-iu-picker__lg"><i aria-hidden="true"></i>红点 = 已被其他项使用</span></div>
                     </div>
                     <button type="button" class="swc-iu-x" data-close="1" aria-label="关闭"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="fill:none;stroke:currentColor" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
                 </div>
@@ -1647,7 +1663,7 @@ class SwcIconUnify extends Plugin {
                     <span class="swc-iu-picker__cur">当前生效：${ICONS[curKey] ? ICONS[curKey][0] : "—"}</span>
                 </div>
                 <div class="swc-iu-pg">
-                    ${ICON_KEYS.map((k) => `<button type="button" class="swc-iu-ic${k === curKey ? " is-on" : ""}" data-key="${k}" title="${ICONS[k][0]}">${iconSvg(k, styleConf)}<span>${ICONS[k][0]}</span></button>`).join("")}
+                    ${ICON_KEYS.map((k) => `<button type="button" class="swc-iu-ic${k === curKey ? " is-on" : ""}${usedBy.has(k) ? " has-used" : ""}" data-key="${k}" title="${usedTip(k)}"><i class="swc-iu-ig">${iconSvg(k, styleConf)}${usedBy.has(k) ? `<i class="swc-iu-used" aria-hidden="true"></i>` : ""}</i><span>${ICONS[k][0]}</span></button>`).join("")}
                 </div>
             </div>`;
         document.body.appendChild(el);
