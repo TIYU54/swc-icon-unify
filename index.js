@@ -105,6 +105,9 @@ const ICONS = {
     grid: ["网格", `<rect x="3.8" y="3.8" width="7" height="7" rx="1.8"/><rect x="13.2" y="3.8" width="7" height="7" rx="1.8"/><rect x="3.8" y="13.2" width="7" height="7" rx="1.8"/><rect x="13.2" y="13.2" width="7" height="7" rx="1.8"/>`],
     filter: ["筛选", `<path d="M4 5.4h16l-6.2 7.2v5.8l-3.6 1.8v-7.6z"/>`],
     cloud: ["云朵", `<path d="M7.4 18.6a4.2 4.2 0 0 1-.6-8.4 5.6 5.6 0 0 1 10.8 1.2 3.6 3.6 0 0 1-.4 7.2z"/>`],
+    cloudCheck: ["云同步", `<path d="M17 15l-5.5 5.5L9 18"/><path d="M5.5 16.1A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 3.5 7.3"/>`],
+    cloudError: ["同步失败", `<path d="M12 12v4.2"/><circle cx="12" cy="20" r="1.05" fill="currentColor" stroke="none"/><path d="M8.1 17A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 0 9h-1.7"/>`],
+    cloudOff: ["同步关闭", `<path d="M10.9 5.3A7 7 0 0 1 15.7 10h1.8a4.5 4.5 0 0 1 4.2 6.1"/><path d="M18.8 18.8A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.8 5.8"/><path d="M2.8 2.8l18.4 18.4"/>`],
     leaf: ["叶子", `<path d="M5 19c0-8 5.4-13.4 14-14 .6 8.4-4.8 14-13 14z"/><path d="M5 19c3-4 6.4-7 11-9.4"/>`],
     arrowLeft: ["左箭头", `<path d="M20 12H4.4"/><path d="M10 5.8L4.4 12l5.6 6.2"/>`],
     arrowRight: ["右箭头", `<path d="M4 12h15.6"/><path d="M14 5.8l5.6 6.2-5.6 6.2"/>`],
@@ -353,6 +356,18 @@ const SOLID_ICONS = {
     cloud: {
         b: `<path d="M7.3 19.2a4.7 4.7 0 0 1-.8-9.3 6.3 6.3 0 0 1 12 1.4 4 4 0 0 1-.5 7.9z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>`
     },
+    cloudCheck: {
+        b: `<path d="M7.3 19.2a4.7 4.7 0 0 1-.8-9.3 6.3 6.3 0 0 1 12 1.4 4 4 0 0 1-.5 7.9z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>`,
+        c: `<path d="M8.2 14.3l2.5 2.5 5.1-5.3" stroke-width="2.1"/>`
+    },
+    cloudError: {
+        b: `<path d="M7.3 19.2a4.7 4.7 0 0 1-.8-9.3 6.3 6.3 0 0 1 12 1.4 4 4 0 0 1-.5 7.9z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>`,
+        c: `<rect x="11" y="8.4" width="2" height="5" rx="1" style="fill:#000;stroke:none"/><circle cx="12" cy="16.1" r="1.15" style="fill:#000;stroke:none"/>`
+    },
+    cloudOff: {
+        b: `<path d="M7.3 19.2a4.7 4.7 0 0 1-.8-9.3 6.3 6.3 0 0 1 12 1.4 4 4 0 0 1-.5 7.9z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>`,
+        c: `<path d="M4.2 4.2l15.6 15.6" stroke-width="2.4"/>`
+    },
     leaf: {
         b: `<path d="M4.6 19.4C4.6 11 10.2 5.2 19.6 4.6c.6 8.6-4.8 14.8-13.2 14.8z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>`,
         c: `<path d="M6.4 18.6c2.8-4 6.2-6.9 10.8-9.2" stroke-width="2"/>`
@@ -533,6 +548,9 @@ const PIXEL_ICONS = {
     grid: "..................................#####..#####....#...####...#....#....##....#....#....##....#....##..####..##.....####..####......####..####.....##..####..##....#....##....#....#....##....#....#...####...#....#####..#####..................................",
     filter: "..................................................############.....##......##......##......##.......##....##.........##..##...........#..#............#..#............#..#............#..#............####............##........................................",
     cloud: "......................................................................#####.........##....##.......##......#......##.......##....##.........##...##..........##..##..........##...##........##.....##########...................................................",
+    cloudCheck: ".....................##............######.........##....##.......##......##......#........####...#...........##..#............#..##...........#...#........#.##...##......##.##......##..##..........#####............###.......................................",
+    cloudError: "....................####..........########.......###....##.......##......##......#........####...#...........##..#............#..##....##.....#..##....##....##...###..##...###....###....####.........................##.......................................",
+    cloudOff: ".................##..............###..............###..##.........####..##.......##.###..##......##..###..####...#....###...###..#.....###...##..##.....###...#..##......###..#...##......###......###########..............###..............##.................",
     leaf: ".........................................................####..........###..#.........##....#........#...##.#.......##..##.##......##.###..#.......####...##.......###...##........##..###.........#####........................................................",
     arrowLeft: "......................................................#..............##.............##.............##..............###########.....###########.....##...............##...............##...............#.........................................................",
     arrowRight: ".........................................................#...............##...............##...............##.....###########.....###########..............##.............##.............##..............#......................................................",
@@ -593,7 +611,7 @@ const HAND_PAIR = {
  folder: ["orange", "gold"], music: ["pink", "blue"], video: ["red", "blue"], book: ["green", "pink"], tag: ["pink", "orange"], link: ["blue", "pink"],
  bell: ["orange", "blue"], eye: ["teal", "gold"], star: ["gold", "red"], flag: ["red", "gold"], pin: ["pink", "blue"], map: ["green", "orange"],
  rocket: ["red", "blue"], sun: ["gold", "orange"], languages: ["violet", "pink"], lock: ["blue", "gold"], heart: ["pink", "gold"], globe: ["teal", "gold"],
- terminal: ["green", "teal"], camera: ["violet", "gold"], user: ["blue", "orange"], grid: ["teal", "orange"], filter: ["orange", "blue"], cloud: ["blue", "pink"],
+ terminal: ["green", "teal"], camera: ["violet", "gold"], user: ["blue", "orange"], grid: ["teal", "orange"], filter: ["orange", "blue"], cloud: ["blue", "pink"], cloudCheck: ["blue", "green"], cloudError: ["blue", "red"], cloudOff: ["blue", "pink"],
  leaf: ["green", "gold"], arrowLeft: ["blue", "orange"], arrowRight: ["blue", "orange"], more: ["violet", "pink"], moon: ["violet", "gold"], monitor: ["blue", "violet"],
  puzzle: ["violet", "teal"], logout: ["red", "blue"], graph: ["green", "pink"],
     mail: ["blue", "gold"],
@@ -710,6 +728,7 @@ const KNOWN = {
  * 顶栏按按钮 id，Dock 按 data-type；未列出的原生项按原 use 图标名 + 标题猜
  * ------------------------------------------------------------------ */
 const NATIVE_TOPBAR = {
+    barSync: ["同步", "cloudCheck"],
     barSearch: ["搜索", "search"],
     barDailyNote: ["日记", "calendar"],
     barRiffCard: ["闪卡", "layers"],
@@ -722,8 +741,10 @@ const NATIVE_TOPBAR = {
     barExit: ["退出应用", "logout"],
     barMore: ["更多", "more"]
 };
-// barSync 的图标会被内核直接改写 use（同步状态），不替换以免丢失状态与报错
-const NATIVE_TOPBAR_SKIP = new Set(["barSync", "barMainMenu", "toolbarVIP", "toolbarTitle"]);
+// 主菜单 / 会员 / 标题由思源直接渲染文字或头像，不替换
+// barSync 的 use 会被内核按同步状态改写（CloudSucc / CloudError / CloudOff / Clock / Cloud），
+// 不跳过，改为按当前状态映射对应图标；同步进行中让出位置给内核的加载动画
+const NATIVE_TOPBAR_SKIP = new Set(["barMainMenu", "toolbarVIP", "toolbarTitle"]);
 const NATIVE_DOCK = {
     file: ["文档树", "folder"],
     outline: ["大纲", "list"],
@@ -982,6 +1003,8 @@ class SwcIconUnify extends Plugin {
         this._applied = new Set();    // 当前被我们替换过的元素
         this._obs = null;
         this._obs2 = null;
+        this._syncObs = null;
+        this._syncEl = null;
         this._sweepTimer = 0;
         this._saveTimer = 0;
         this._timers = [];
@@ -1029,6 +1052,11 @@ class SwcIconUnify extends Plugin {
             this._obs2.disconnect();
             this._obs2 = null;
         }
+        if (this._syncObs) {
+            this._syncObs.disconnect();
+            this._syncObs = null;
+        }
+        this._syncEl = null;
         if (this._sweepTimer) {
             clearTimeout(this._sweepTimer);
             this._sweepTimer = 0;
@@ -1107,6 +1135,9 @@ class SwcIconUnify extends Plugin {
             return;
         }
         this._dockMap = null;
+        // 同步按钮的状态全写在它自身的属性上（use 的 xlink:href / aria-busy / class），单独盯着它
+        const syncEl = document.getElementById("barSync");
+        if (syncEl) this._watchSync(syncEl);
         const desired = new Set();
         const want = (el, key) => {
             this._apply(el, key);
@@ -1131,6 +1162,7 @@ class SwcIconUnify extends Plugin {
             this._nativeTopbarEls().forEach((el) => {
                 const key = "sys:topbar:" + el.id;
                 if (this._isExcluded(key)) return;
+                if (el.id === "barSync" && this._nativeSyncBusy(el)) return;
                 want(el, this._iconForNative(key, el));
             });
             this._nativeDockEls().forEach((el) => {
@@ -1144,6 +1176,15 @@ class SwcIconUnify extends Plugin {
             if (!desired.has(el)) this._restoreEl(el);
         });
         this._refreshPanel();
+    }
+
+    _watchSync(el) {
+        if (this._syncEl === el && this._syncObs) return;
+        if (this._syncObs) this._syncObs.disconnect();
+        this._syncEl = el;
+        this._syncObs = new MutationObserver(() => this.scheduleSweep());
+        // 不用 attributeFilter：Chrome 对 xlink:href 这类带前缀的属性在过滤模式下不回报变化
+        this._syncObs.observe(el, { attributes: true, subtree: true });
     }
 
     /* 叠加式替换：原 DOM 原样保留（内核会读 use 保存布局 / 切主题），只加类隐藏并插入我们的 svg */
@@ -1214,6 +1255,7 @@ class SwcIconUnify extends Plugin {
     }
 
     _nativeAutoKey(key, el) {
+        if (key === "sys:topbar:barSync") return this._nativeSyncKey(el);
         if (key === "sys:topbar:barMode") return this._nativeModeKey(el);
         if (key.startsWith("sys:topbar:")) {
             const id = key.slice("sys:topbar:".length);
@@ -1232,6 +1274,22 @@ class SwcIconUnify extends Plugin {
         const iconName = href.split("#").pop().replace(/^icon/, "");
         if (!iconName) return DEFAULT_ICON;
         return autoIconFor(iconName.toLowerCase(), title || "");
+    }
+
+    // 同步按钮：思源内核按同步状态改写原 use，读取它映射到对应图标
+    _nativeSyncKey(el) {
+        const use = el.querySelector("use");
+        const href = (use && (use.getAttribute("xlink:href") || use.getAttribute("href"))) || "";
+        if (/iconCloudSucc/i.test(href)) return "cloudCheck";
+        if (/iconCloudError/i.test(href)) return "cloudError";
+        if (/iconCloudOff/i.test(href)) return "cloudOff";
+        if (/iconClock/i.test(href)) return "clock";
+        return "cloud";
+    }
+
+    // 同步进行中：内核把原 svg 隐藏并插入 .b3-loading 转圈，此时让出位置不叠加
+    _nativeSyncBusy(el) {
+        return el.getAttribute("aria-busy") === "true" || !!el.querySelector(".b3-loading");
     }
 
     _nativeModeKey(el) {

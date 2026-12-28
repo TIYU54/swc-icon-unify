@@ -2,7 +2,7 @@
   "name": "swc-icon-unify",
   "url": "https://github.com/TIYU54/swc-icon-unify",
   "author": "失焦",
-  "version": "1.10.2",
+  "version": "1.11.0",
   "minAppVersion": "3.0.0",
   "backends": [
     "all"
@@ -16,8 +16,8 @@
     "zh_CN": "图标统一"
   },
   "description": {
-    "default": "One clean icon language for SiYuan: replace other plugins’ and SiYuan’s native top bar / dock icons in one click. 88 hand-crafted icons × 7 packs (line / solid / duotone / pixel / hand-drawn / solid hand-drawn / no-line hand-drawn), from minimal line icons to two-tone hand-drawn sets; three line styles, automatic matching for newly installed plugins, per-item picker and skip, light & dark themes, live apply and non-destructive restore.",
-    "zh_CN": "给思源换上一套统一的图标语言：一键替换其他插件与思源原生顶栏、Dock 图标，88 枚图标 × 7 套素材（线性 / 面性 / 双色 / 像素 / 手绘 / 实心手绘 / 无描线），从极简线性到双色手绘随心切换；线性含纤细 / 标准 / 粗实三档，自动识别新装插件，支持逐项指定与跳过，适配深浅主题，改动即时生效、随时一键还原。"
+    "default": "One clean icon language for SiYuan: replace other plugins’ and SiYuan’s native top bar / dock icons in one click. 91 hand-crafted icons × 7 packs (line / solid / duotone / pixel / hand-drawn / solid hand-drawn / no-line hand-drawn), from minimal line icons to two-tone hand-drawn sets; three line styles, automatic matching for newly installed plugins, per-item picker and skip, light & dark themes, live apply and non-destructive restore.",
+    "zh_CN": "给思源换上一套统一的图标语言：一键替换其他插件与思源原生顶栏、Dock 图标，91 枚图标 × 7 套素材（线性 / 面性 / 双色 / 像素 / 手绘 / 实心手绘 / 无描线），从极简线性到双色手绘随心切换；线性含纤细 / 标准 / 粗实三档，自动识别新装插件，支持逐项指定与跳过，适配深浅主题，改动即时生效、随时一键还原。"
   },
   "readme": {
     "default": "README.md",
