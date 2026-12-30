@@ -137,6 +137,25 @@ const ICONS = {
     refresh: ["刷新", `<path d="M20 5.2v4.8h-4.8"/><path d="M19.2 10A8 8 0 1 0 20 14.4"/>`],
     share: ["分享", `<circle cx="18" cy="5.4" r="2.8"/><circle cx="6" cy="12" r="2.8"/><circle cx="18" cy="18.6" r="2.8"/><path d="M8.6 10.6l6.8-3.7M8.6 13.4l6.8 3.7"/>`],
     compass: ["指南针", `<circle cx="12" cy="12" r="8.8"/><path d="M15.7 8.3l-2.2 5.2-5.2 2.2 2.2-5.2z"/>`],
+    winMin: ["最小化", `<path d="M5.6 12h12.8"/>`],
+    winMax: ["最大化", `<rect x="5" y="5" width="14" height="14" rx="1.6"/>`],
+    winRestore: ["还原", `<path d="M9.2 4.6h7.6A2.2 2.2 0 0 1 19 6.8v7.6"/><rect x="4.6" y="8.2" width="11.2" height="11.2" rx="2"/>`],
+    winClose: ["窗口关闭", `<path d="M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>`],    library: ["书架", `<rect x="3.8" y="4.2" width="4.2" height="15.4" rx="1.1"/><rect x="9.9" y="4.2" width="4.2" height="15.4" rx="1.1"/><path d="M15.6 5.4l3.5-.9 3.1 13.3-3.8 1z"/><path d="M3 20.2h17.8"/>`],
+    reading: ["阅读", `<path d="M12 6.2C10.4 4.9 8 4.3 4.6 4.5v13.4c3.4-.2 5.8.4 7.4 1.7 1.6-1.3 4-1.9 7.4-1.7V4.5c-3.4-.2-5.8.4-7.4 1.7z"/><path d="M12 6.2v13.4"/><path d="M15 7.4v4.5l1.2-1 1.2 1V7.6"/>`],
+    article: ["文章", `<rect x="4.8" y="3.6" width="14.4" height="16.8" rx="2.4"/><path d="M8.2 8.2h7.6M8.2 11.4h4.6"/><rect x="8.2" y="13.8" width="7.6" height="3.6" rx=".8"/>`],
+    ebook: ["电子书", `<rect x="5" y="3.6" width="14" height="16.8" rx="2.6"/><path d="M8.4 6.6h7.2M8.4 10.4h7.2M8.4 13.4h4.4"/><circle cx="12" cy="17.4" r=".9" fill="currentColor" stroke="none"/>`],
+    brain: ["学习", `<path d="M12 5.2a3.2 3.2 0 0 0-5.6 1.4 3 3 0 0 0-1.6 4.8 3 3 0 0 0 2 4.4A3 3 0 0 0 12 18.4z"/><path d="M12 5.2a3.2 3.2 0 0 1 5.6 1.4 3 3 0 0 1 1.6 4.8 3 3 0 0 1-2 4.4A3 3 0 0 1 12 18.4z"/><path d="M12 5.2v13.2M8.4 9.4c1.2.2 2 .8 2.4 1.8M15.6 9.4c-1.2.2-2 .8-2.4 1.8M8.6 14c1 .1 1.8.6 2.2 1.4M15.4 14c-1 .1-1.8.6-2.2 1.4"/>`],
+    callout: ["提示框", `<path d="M4 6.2A2.8 2.8 0 0 1 6.8 3.4h10.4A2.8 2.8 0 0 1 20 6.2v7.2a2.8 2.8 0 0 1-2.8 2.8H10.2l-4.6 3.6v-3.6H6.8A2.8 2.8 0 0 1 4 13.4z"/><path d="M12 7.2v3.6"/><circle cx="12" cy="13.4" r=".9" fill="currentColor" stroke="none"/>`],
+    highlighter: ["高亮", `<path d="M14.6 4.4l5 5-7.8 7.8-5-5z"/><path d="M7.8 12.2l4 4-2.2 2.2H4.8l-.6-3.6z"/><path d="M4.4 20.4h9.4"/>`],
+    toc: ["大纲", `<path d="M4.2 5.8h15.6M4.2 10.4h15.6M8.6 15h11.2M8.6 19.4h7.2"/>`],
+    draw: ["画板", `<rect x="3.4" y="4.6" width="17.2" height="13.4" rx="2.2"/><path d="M6.6 14.6c1.8-4 3.5-4 4.8-.8s3 2.8 5.8-.2"/><path d="M8 20.4h8"/>`],
+    box: ["资源包", `<rect x="3.6" y="7.4" width="16.8" height="12.4" rx="2"/><path d="M3.6 11.4h16.8M8.8 7.4V4.8h6.4v2.6M12 4.8v6.6"/>`],
+    table: ["表格", `<rect x="3.6" y="4.8" width="16.8" height="14.4" rx="2"/><path d="M3.6 9.6h16.8M3.6 14.4h16.8M9.4 4.8v14.4M14.8 4.8v14.4"/>`],
+    bulb: ["灯泡", `<path d="M12 3.8a5.6 5.6 0 0 0-3.4 10c.8.6 1.2 1.4 1.2 2.4h4.4c0-1 .4-1.8 1.2-2.4A5.6 5.6 0 0 0 12 3.8z"/><path d="M9.8 18.8h4.4M10.6 21h2.8"/>`],
+    shield: ["盾牌", `<path d="M12 3.4l7.2 2.6v5.6c0 4.4-2.8 7.6-7.2 9-4.4-1.4-7.2-4.6-7.2-9V6z"/><path d="M8.8 12l2.2 2.2 4.4-4.6"/>`],
+    key: ["钥匙", `<circle cx="8" cy="15.6" r="4"/><path d="M10.8 12.8l8.4-8.4M16.2 7.4l2.4 2.4M14 9.6l2 2"/>`],
+    headphones: ["耳机", `<path d="M4.4 14v-2.4a7.6 7.6 0 0 1 15.2 0V14"/><rect x="3.4" y="13.2" width="3.8" height="6.2" rx="1.6"/><rect x="16.8" y="13.2" width="3.8" height="6.2" rx="1.6"/>`],
+    paperclip: ["附件", `<path d="M8.4 12.6l6.8-6.8a3.1 3.1 0 0 1 4.4 4.4l-8.4 8.4a4.6 4.6 0 0 1-6.5-6.5l8.2-8.2"/>`]
 };
 /* ------------------------------------------------------------------ *
  * 另一套图形素材：面性实心（Solid）图标集
@@ -472,6 +491,76 @@ const SOLID_ICONS = {
         c: `<path d="M15.8 8.2l-2.2 5.2-5.4 2.4 2.2-5.2z" style="fill:#000;stroke:none"/>`,
         r: `<path d="M15.8 8.2l-2.2 5.2-2.6-2z"/>`
     },
+    winMin: {
+        b: `<rect x="4.4" y="10.4" width="15.2" height="3.2" rx="1.6"/>`
+    },
+    winMax: {
+        b: `<path fill-rule="evenodd" d="M6.4 4h11.2A2.4 2.4 0 0 1 20 6.4v11.2a2.4 2.4 0 0 1-2.4 2.4H6.4A2.4 2.4 0 0 1 4 17.6V6.4A2.4 2.4 0 0 1 6.4 4zm1.6 2.8a1.2 1.2 0 0 0-1.2 1.2v8a1.2 1.2 0 0 0 1.2 1.2h8a1.2 1.2 0 0 0 1.2-1.2v-8a1.2 1.2 0 0 0-1.2-1.2z"/>`
+    },
+    winRestore: {
+        b: `<rect x="8.6" y="4.2" width="11.2" height="11.2" rx="2"/><rect x="4.2" y="8.6" width="11.2" height="11.2" rx="2"/>`,
+        c: `<rect x="3.1" y="7.5" width="13.4" height="13.4" rx="3" stroke-width="2.2" fill="none"/>`
+    },
+    winClose: {
+        b: `<path d="M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>`
+    },    library: {
+        b: `<rect x="3.4" y="3.8" width="4.6" height="16" rx="1.2"/><rect x="9.9" y="3.8" width="4.6" height="16" rx="1.2"/><path d="M15.6 5.5l3.6-.9 3 12.8-3.8.9z"/><path d="M3 19.8h18v1.8H3z"/>`
+    },
+    reading: {
+        b: `<path d="M12 6.4C10.2 5 7.7 4.4 4.2 4.6a.8.8 0 0 0-.8.8v13.4c0 .5.4.8.9.8 3.3-.2 5.5.4 7 1.6.4.3.9.3 1.3 0 1.5-1.2 3.7-1.8 7-1.6.5 0 .9-.3.9-.8V5.4a.8.8 0 0 0-.8-.8c-3.5-.2-6 .4-7.8 1.8z"/>`,
+        c: `<path d="M12 6v14M15 7.5v4.4l1.2-1 1.2 1V7.5" stroke-width="1.9"/>`
+    },
+    article: {
+        b: `<rect x="4.4" y="3.2" width="15.2" height="17.6" rx="2.8"/>`,
+        c: `<path d="M8 8.4h8M8 11.8h4.6" stroke-width="2"/><rect x="8" y="14.2" width="8" height="3.6" rx="1" style="fill:#000;stroke:none"/>`
+    },
+    ebook: {
+        b: `<rect x="4.6" y="3.2" width="14.8" height="17.6" rx="3"/>`,
+        c: `<path d="M8.2 7h7.6M8.2 10.8h7.6M8.2 14.4h4.6" stroke-width="2"/><circle cx="12" cy="17.6" r="1" style="fill:#000;stroke:none"/>`
+    },
+    brain: {
+        b: `<path d="M12 5.2a3.2 3.2 0 0 0-5.6 1.4 3 3 0 0 0-1.6 4.8 3 3 0 0 0 2 4.4A3 3 0 0 0 12 18.4z"/><path d="M12 5.2a3.2 3.2 0 0 1 5.6 1.4 3 3 0 0 1 1.6 4.8 3 3 0 0 1-2 4.4A3 3 0 0 1 12 18.4z"/>`,
+        c: `<path d="M12 5.2v13.2M8.4 9.4c1.2.2 2 .9 2.4 1.9M15.6 9.4c-1.2.2-2 .9-2.4 1.9M8.6 14c1 .1 1.8.6 2.2 1.4M15.4 14c-1 .1-1.8.6-2.2 1.4" stroke-width="1.7"/>`
+    },
+    callout: {
+        b: `<path d="M6.6 3.4h10.8a3.2 3.2 0 0 1 3.2 3.2v7.2a3.2 3.2 0 0 1-3.2 3.2h-6.2L6 20.6V17a3.2 3.2 0 0 1-2.6-3.2V6.6a3.2 3.2 0 0 1 3.2-3.2z"/>`,
+        c: `<rect x="11" y="6.8" width="2" height="4.4" rx="1" style="fill:#000;stroke:none"/><circle cx="12" cy="13.4" r="1.1" style="fill:#000;stroke:none"/>`
+    },
+    highlighter: {
+        b: `<path d="M15.2 4l4.8 4.8-7.8 7.8-4.8-4.8z"/><path d="M7.9 11.9l4.2 4.2-2.4 2.4H4.8l-.6-3.7z"/><path d="M4.2 20.4h9.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>`
+    },
+    toc: {
+        b: `<rect x="3.6" y="5.1" width="4" height="2.2" rx="1.1"/><rect x="9.8" y="5.1" width="10.6" height="2.2" rx="1.1"/><rect x="3.6" y="10.9" width="4" height="2.2" rx="1.1"/><rect x="9.8" y="10.9" width="7.4" height="2.2" rx="1.1"/><rect x="6.6" y="16.7" width="3.4" height="2.2" rx="1.1"/><rect x="12.4" y="16.7" width="8" height="2.2" rx="1.1"/>`
+    },
+    draw: {
+        b: `<rect x="3" y="4.2" width="18" height="13.8" rx="2.6"/>`,
+        c: `<path d="M6.4 14.6c1.8-4 3.5-4 4.8-.8s3 2.8 5.8-.2" stroke-width="2.2"/><path d="M8.2 20.4h7.6" stroke-width="2.2"/>`
+    },
+    box: {
+        b: `<rect x="3.2" y="7" width="17.6" height="13" rx="2.2"/>`,
+        c: `<path d="M3.2 11h17.6" stroke-width="2"/><path d="M8.6 7V4.4h6.8V7M12 4.4v6.6" stroke-width="1.8"/>`
+    },
+    table: {
+        b: `<rect x="3" y="4.4" width="18" height="15.2" rx="2.6"/>`,
+        c: `<path d="M3 9.2h18M3 14h18M9.2 4.4v15.2M15 4.4v15.2" stroke-width="1.9"/>`
+    },
+    bulb: {
+        b: `<path d="M12 3.4a5.8 5.8 0 0 0-3.5 10.4c.8.6 1.2 1.4 1.3 2.4h4.4c.1-1 .5-1.8 1.3-2.4A5.8 5.8 0 0 0 12 3.4z"/><rect x="9.6" y="17.6" width="4.8" height="1.8" rx=".9"/><rect x="10.4" y="20.2" width="3.2" height="1.4" rx=".7"/>`
+    },
+    shield: {
+        b: `<path d="M12 3l7.4 2.7v5.8c0 4.5-2.8 7.8-7.4 9.4-4.6-1.6-7.4-4.9-7.4-9.4V5.7z"/>`,
+        c: `<path d="M8.6 11.9l2.3 2.3 4.6-4.8" stroke-width="2.3"/>`
+    },
+    key: {
+        b: `<circle cx="8" cy="15.4" r="4.4"/><path d="M10.9 12.7l8.2-8.2 2.4 2.4-2 2 1.6 1.6-2.4 2.4-1.6-1.6-2.1 2.1z"/>`,
+        c: `<circle cx="8" cy="15.4" r="1.7" style="fill:#000;stroke:none"/>`
+    },
+    headphones: {
+        b: `<path d="M4 14.4v-2.8a8 8 0 0 1 16 0v2.8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="3" y="13" width="4.6" height="7" rx="2"/><rect x="16.4" y="13" width="4.6" height="7" rx="2"/>`
+    },
+    paperclip: {
+        b: `<path d="M8.2 12.7l6.6-6.6a3.2 3.2 0 0 1 4.5 4.5l-8.3 8.3a4.8 4.8 0 0 1-6.8-6.8l8.1-8.1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`
+    }
 };
 
 const ICON_KEYS = Object.keys(ICONS);
@@ -488,6 +577,8 @@ const DEFAULT_ICON = "cube";
  * 把线性图标按 16×16 网格重采样成 1-bit 点阵（覆盖度 ≥ 42% 记为实心像素），
  * 每项是 256 个字符（16 行 × 16 列，# 为实心、. 为空），渲染时拼成整像素路径。
  * ------------------------------------------------------------------ */
+// 16×16 点阵辅助：每行 16 个字符（# 实心 . 空），自动补齐列宽
+const _pix = (...rows) => rows.join("");
 const PIXEL_ICONS = {
     cube: "......................................####..........###..###.......##......##.....###......###....#####..#####....##..####..##....##...##...##....##...##...##....##...##...##.....##..##..##.......########..........####......................................",
     briefcase: "......................................####...........##..##.......############....##........##...##..........##..##..........##..##############..##..........##..##..........##..##..........##...##........##....############..................................",
@@ -579,7 +670,299 @@ const PIXEL_ICONS = {
     clipboard: "......................####..........########.......##########......#.######.#......#........#......#........#......#.######.#......#........#......#..###...#......#.####...#......#........#......#........#......##########.......########....................",
     refresh: "......................................................#####..#......##########.....##......###.....#.....#####....##..............##..............##.........#....##........##....##........##.....##......##.......###..###.........######.....................",
     share: "...........................##.............####...........##..##..........#####.....##..#######....######.........##..##..........##..##...........######...........##..#######...........#####...........##..##...........####.............##...................",
-    compass: ".......................##...........########.......###....###.....##........##....##.....##.##....#....####..#...##...##.#...##..##...#.##...##...#..####....#....##.##.....##....##........##.....###....###.......########...........##......................."
+    compass: ".......................##...........########.......###....###.....##........##....##.....##.##....#....####..#...##...##.#...##..##...#.##...##...#..####....#....##.##.....##....##........##.....###....###.......########...........##.......................",
+    winMin: "....................................................................................................................########........########....................................................................................................................",
+    winMax: "....................................................................########........#......#........#......#........#......#........#......#........#......#........#......#........########....................................................................",
+    winRestore: ".......................................................######..........#....#..........#....#......######...#......#....#...#......#....#####......#....#..........#....#..........#....#..........######.......................................................",
+    winClose: "....................................................................#......#.........#....#...........#..#.............##..............##.............#..#...........#....#.........#......#....................................................................",
+    library: _pix(
+        "................",
+        "................",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "...##..##..##...",
+        "################",
+        "................"
+    ),
+    reading: _pix(
+        "................",
+        "................",
+        "..###......###..",
+        "..####....####..",
+        "..#####..#####..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..###..##..###..",
+        "...##......##...",
+        "................"
+    ),
+    article: _pix(
+        "................",
+        "..############..",
+        "..#..........#..",
+        "..#..######..#..",
+        "..#..######..#..",
+        "..#..........#..",
+        "..#.########.#..",
+        "..#..........#..",
+        "..#.########.#..",
+        "..#..........#..",
+        "..#.######...#..",
+        "..#..........#..",
+        "..#..........#..",
+        "..############..",
+        "................",
+        "................"
+    ),
+    ebook: _pix(
+        "................",
+        "...##########...",
+        "...#........#...",
+        "...#.######.#...",
+        "...#........#...",
+        "...#.######.#...",
+        "...#........#...",
+        "...#.####...#...",
+        "...#........#...",
+        "...#........#...",
+        "...#........#...",
+        "...#........#...",
+        "...#........#...",
+        "...#........#...",
+        "...##########...",
+        "......####......"
+    ),
+    brain: _pix(
+        "................",
+        "....##....##....",
+        "...####..####...",
+        "..##..####..##..",
+        "..##..####..##..",
+        ".##.###..###.##.",
+        ".##..#.##.#..##.",
+        ".##..#.##.#..##.",
+        ".##..#.##.#..##.",
+        ".##..######..##.",
+        "..##..####..##..",
+        "..##...##...##..",
+        "...##......##...",
+        "....########....",
+        "................",
+        "................"
+    ),
+    callout: _pix(
+        "................",
+        ".##############.",
+        ".#............#.",
+        ".#.....##.....#.",
+        ".#.....##.....#.",
+        ".#.....##.....#.",
+        ".#............#.",
+        ".#.....##.....#.",
+        ".#............#.",
+        ".##############.",
+        "..###...........",
+        "..##............",
+        "..#.............",
+        "................",
+        "................",
+        "................"
+    ),
+    highlighter: _pix(
+        "................",
+        ".............##.",
+        "............###.",
+        "...........###..",
+        "..........###...",
+        ".........###....",
+        "........###.....",
+        ".......###......",
+        "......###.......",
+        ".....###........",
+        "....###.........",
+        "...###..........",
+        "..###...........",
+        ".###............",
+        "################",
+        "................"
+    ),
+    toc: _pix(
+        "................",
+        ".##..#########..",
+        ".##..#########..",
+        "................",
+        ".##..#########..",
+        ".##..#########..",
+        "................",
+        "....##..#####...",
+        "....##..#####...",
+        "................",
+        "....##..#####...",
+        "....##..#####...",
+        "................",
+        "................",
+        "................",
+        "................"
+    ),
+    draw: _pix(
+        "................",
+        "..############..",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..##......#..",
+        "..#.###..#...#..",
+        "..#..#####...#..",
+        "..#....###...#..",
+        "..#..........#..",
+        "..############..",
+        ".......##.......",
+        ".......##.......",
+        "......####......",
+        "................",
+        "................"
+    ),
+    box: _pix(
+        "................",
+        "...##########...",
+        "...#........#...",
+        ".##############.",
+        ".#......##....#.",
+        ".#......##....#.",
+        ".#......##....#.",
+        ".#......##....#.",
+        ".#..########..#.",
+        ".#......##....#.",
+        ".#......##....#.",
+        ".#......##....#.",
+        ".#............#.",
+        ".##############.",
+        "................",
+        "................"
+    ),
+    table: _pix(
+        "................",
+        ".##############.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".##############.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".##############.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".#...#....#...#.",
+        ".##############.",
+        "................",
+        "................"
+    ),
+    bulb: _pix(
+        "......####......",
+        ".....######.....",
+        "....###..###....",
+        "....##....##....",
+        "....##....##....",
+        "....##....##....",
+        "....###..###....",
+        ".....######.....",
+        "......####......",
+        "......####......",
+        ".....######.....",
+        "......####......",
+        "......####......",
+        ".....######.....",
+        "....########....",
+        "................"
+    ),
+    shield: _pix(
+        "................",
+        "..############..",
+        "..############..",
+        "..##........##..",
+        "..##..####..##..",
+        "..##..####..##..",
+        "..##...##...##..",
+        "..##...##...##..",
+        "...##..##..##...",
+        "...##..##..##...",
+        "....##....##....",
+        ".....##..##.....",
+        "......####......",
+        ".......##.......",
+        "................",
+        "................"
+    ),
+    key: _pix(
+        "................",
+        "....###.........",
+        "...#...#........",
+        "..#.....#.......",
+        "..#.....#.......",
+        "...#...#........",
+        "....###.........",
+        ".....###........",
+        "......##........",
+        ".......###......",
+        "........##......",
+        ".........##.....",
+        "..........##....",
+        "..........###...",
+        "...........##...",
+        "................"
+    ),
+    headphones: _pix(
+        "................",
+        "....########....",
+        "...#........#...",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..........#..",
+        "..#..........#..",
+        ".##..........##.",
+        ".###........###.",
+        ".###........###.",
+        ".###........###.",
+        ".###........###.",
+        "..##........##..",
+        "................"
+    ),
+    paperclip: _pix(
+        "................",
+        "........#####...",
+        ".......#.....#..",
+        ".......#.....#..",
+        "......#.....#...",
+        "......#.....#...",
+        ".....#.....#....",
+        ".....#.....#....",
+        "....#.....#.....",
+        "....#.....#.....",
+        "...#.....#......",
+        "...#.....#......",
+        "...#....#.......",
+        "...######.......",
+        "................",
+        "................"
+    )
 };
 
 /* ------------------------------------------------------------------ *
@@ -633,7 +1016,27 @@ const HAND_PAIR = {
     clipboard: ["blue", "orange"],
     refresh: ["teal", "blue"],
     share: ["blue", "pink"],
-    compass: ["pink", "blue"]
+    compass: ["pink", "blue"],
+    winMin: ["blue", "gold"],
+    winMax: ["violet", "teal"],
+    winRestore: ["teal", "orange"],
+    winClose: ["red", "gold"],
+    library: ["blue", "orange"],
+    reading: ["teal", "gold"],
+    article: ["violet", "pink"],
+    ebook: ["green", "orange"],
+    brain: ["pink", "blue"],
+    callout: ["orange", "blue"],
+    highlighter: ["gold", "pink"],
+    toc: ["blue", "teal"],
+    draw: ["orange", "violet"],
+    box: ["teal", "pink"],
+    table: ["green", "gold"],
+    bulb: ["gold", "orange"],
+    shield: ["blue", "green"],
+    key: ["violet", "gold"],
+    headphones: ["red", "blue"],
+    paperclip: ["teal", "orange"]
 };
 // 主体 b 里哪些顶层元素用强调色（其余用主色）
 const HAND_AIDX = {
@@ -682,8 +1085,135 @@ function handColorParts(key) {
     return { P, A, paint: bhtml + chtml + rhtml, ghost: ghtml };
 }
 
-const PACKS = ["line", "solid", "duo", "pixel", "hand", "color", "noline"];
-const PACK_LABEL = { line: "线性描边素材", solid: "面性实心素材", duo: "双色层次素材", pixel: "像素风素材", hand: "手绘风素材", color: "实心手绘素材", noline: "无描线手绘素材" };
+const PASTEL_COLOR = {
+    red: "#EF4444", orange: "#F97316", gold: "#EAB308", green: "#10B981",
+    teal: "#06B6D4", blue: "#3B82F6", violet: "#8B5CF6", pink: "#EC4899"
+};
+
+/* ------------------------------------------------------------------ *
+ * 第八套图形素材：双阶极简（16×16 体量双阶 consistent-svg-icons 规范）
+ * 16×16 网格 + 1.5px 统一圆角线宽 + 柔实次级体量（.swc-iu-sec，浅色 38% / 深色 40%）
+ * + 100% 实心/结构主特征 + <mask> 干净负形留白（每实例独立 id），方向/操作类保持纯单色
+ * ------------------------------------------------------------------ */
+const DUOMIN_16 = {
+    home: `<path class="swc-iu-sec" fill="currentColor" d="M3.25 7.1 8 3.35l4.75 3.75v5.15c0 .97-.78 1.75-1.75 1.75H5c-.97 0-1.75-.78-1.75-1.75Z"/><path fill="currentColor" d="M6.65 14v-3.15c0-.75.6-1.35 1.35-1.35s1.35.6 1.35 1.35V14Z"/><path d="m2 7.65 5.4-4.25a.95.95 0 0 1 1.2 0L14 7.65" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    folder: `<path class="swc-iu-sec" fill="currentColor" d="M2 4.75C2 3.51 3.01 2.5 4.25 2.5h2.1c.48 0 .93.23 1.21.62l.54.76c.22.3.57.47.94.47h2.71c1.24 0 2.25 1.01 2.25 2.25v5.15C14 12.99 12.99 14 11.75 14h-7.5C3.01 14 2 12.99 2 11.75Z"/><path fill="currentColor" d="M2 7.5c0-.64.51-1.15 1.15-1.15h9.7c.64 0 1.15.51 1.15 1.15v4.25C14 12.99 12.99 14 11.75 14h-7.5C3.01 14 2 12.99 2 11.75Z"/>`,
+    fileText: `<path class="swc-iu-sec" fill="currentColor" d="M3 3.75C3 2.78 3.78 2 4.75 2h4.6L13 5.65v6.6C13 13.22 12.22 14 11.25 14h-6.5C3.78 14 3 13.22 3 12.25Z"/><path fill="currentColor" d="M9.35 2v2.5c0 .64.51 1.15 1.15 1.15H13Z"/><path d="M5.5 8.5h5M5.5 11h3.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    bookOpen: `<path class="swc-iu-sec" fill="currentColor" d="M2 4.25C2 3.42 2.72 2.8 3.54 2.9c1.62.2 3.16.72 4.06 1.5v8.85c-.9-.78-2.44-1.3-4.06-1.5-.82-.1-1.54-.72-1.54-1.55Z"/><path fill="currentColor" d="M14 4.25c0-.83-.72-1.45-1.54-1.35-1.62.2-3.16.72-4.06 1.5v8.85c.9-.78 2.44-1.3 4.06-1.5.82-.1 1.54-.72 1.54-1.55Z"/>`,
+    calendar: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="3.5" width="12" height="10.5" rx="2.25"/><path fill="currentColor" d="M2 5.75C2 4.51 3.01 3.5 4.25 3.5h7.5c1.24 0 2.25 1.01 2.25 2.25V6.6H2Z"/><path d="M5.5 2v2.25M10.5 2v2.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5.75" cy="9.75" r="1" fill="currentColor"/><circle cx="9.25" cy="9.75" r="1" fill="currentColor"/>`,
+    search: `<circle class="swc-iu-sec" fill="currentColor" cx="7" cy="7" r="4.5"/><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10.45 10.45 3.3 3.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    layers: `<path fill="currentColor" d="M7.42 2.38a1.15 1.15 0 0 1 1.16 0l4.98 2.84a.65.65 0 0 1 0 1.12L8.58 9.18a1.15 1.15 0 0 1-1.16 0L2.44 6.34a.65.65 0 0 1 0-1.12Z"/><path class="swc-iu-sec" d="m2.5 9.15 5.5 3.1 5.5-3.1M2.5 11.75 8 14.85l5.5-3.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    cloud: `<path class="swc-iu-sec" fill="currentColor" d="M4.5 12.25a2.85 2.85 0 0 1-.4-5.67A4.25 4.25 0 0 1 12.2 7.4a2.5 2.5 0 0 1-.3 4.85Z"/><path fill="currentColor" d="M4.5 12.25h7.4a2.5 2.5 0 0 0 .3-4.85 4.25 4.25 0 0 0-4.1-3.15c-.85 0-1.64.25-2.3.68a3.25 3.25 0 0 1 3.7 3.22c0 1.78-1.42 3.22-3.2 3.25H4.5Z"/>`,
+    cloudCheck: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="8.6" cy="11.2" r="3.6" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M4.5 12.25a2.85 2.85 0 0 1-.4-5.67A4.25 4.25 0 0 1 12.2 7.4a2.5 2.5 0 0 1-.3 4.85Z"/><path d="m6.35 11.15 1.55 1.55 3.35-3.45" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    cloudError: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><rect x="6.25" y="7" width="3.5" height="7.75" rx="1.75" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M4.5 12.25a2.85 2.85 0 0 1-.4-5.67A4.25 4.25 0 0 1 12.2 7.4a2.5 2.5 0 0 1-.3 4.85Z"/><path d="M8 8.25v2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="13.35" r="1" fill="currentColor"/>`,
+    cloudOff: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="M1.25 3.25 3.25 1.25 14.75 12.75 12.75 14.75Z" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M4.5 12.25a2.85 2.85 0 0 1-.4-5.67A4.25 4.25 0 0 1 12.2 7.4a2.5 2.5 0 0 1-.3 4.85Z"/><path d="m2.25 2.25 11.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    bot: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="5" width="12" height="8.75" rx="2.75"/><path d="M8 5V2.75M6.25 2.75h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5.85" cy="9" r="1.05" fill="currentColor"/><circle cx="10.15" cy="9" r="1.05" fill="currentColor"/><path d="M6.4 11.45h3.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    graph: `<path class="swc-iu-sec" d="M4.25 4.25h7.5M4.25 4.25 8 12.25M11.75 4.25 8 12.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="4.25" cy="4.25" r="2.1" fill="currentColor"/><circle cx="11.75" cy="4.25" r="2.1" fill="currentColor"/><circle cx="8" cy="12.25" r="2.1" fill="currentColor"/>`,
+    bookmark: `<path class="swc-iu-sec" fill="currentColor" d="M3.75 3.75C3.75 2.78 4.53 2 5.5 2h5c.97 0 1.75.78 1.75 1.75V14L8 11.2 3.75 14Z"/><path fill="currentColor" d="M3.75 3.75C3.75 2.78 4.53 2 5.5 2h5c.97 0 1.75.78 1.75 1.75V5.5h-8.5Z"/>`,
+    tag: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="5.75" cy="5.75" r="1.45" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M2.25 4c0-.97.78-1.75 1.75-1.75h3.35c.46 0 .91.18 1.24.51l4.85 4.85a1.75 1.75 0 0 1 0 2.48l-3.35 3.35a1.75 1.75 0 0 1-2.48 0L2.76 8.59a1.75 1.75 0 0 1-.51-1.24Z"/><circle cx="5.75" cy="5.75" r="1.25" fill="currentColor"/>`,
+    bell: `<path class="swc-iu-sec" fill="currentColor" d="M8 2.25a4.25 4.25 0 0 0-4.25 4.25v2.9L2.5 11.25h11l-1.25-1.85V6.5A4.25 4.25 0 0 0 8 2.25Z"/><path d="M2.5 11.25h11M6.4 13.2a1.65 1.65 0 0 0 3.2 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    settings: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="10.25" cy="5" r="2.8" fill="black"/><circle cx="5.75" cy="11" r="2.8" fill="black"/></mask></defs><path class="swc-iu-sec" mask="url(#__MID__)" d="M2.25 5h11.5M2.25 11h11.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10.25" cy="5" r="2" fill="currentColor"/><circle cx="5.75" cy="11" r="2" fill="currentColor"/>`,
+    sparkles: `<path fill="currentColor" d="M6.75 2 8 5.25 11.25 6.5 8 7.75 6.75 11 5.5 7.75 2.25 6.5 5.5 5.25Z"/><path class="swc-iu-sec" fill="currentColor" d="m11.75 9.25.75 1.85 1.85.75-1.85.75-.75 1.85-.75-1.85-1.85-.75 1.85-.75Z"/>`,
+    star: `<path class="swc-iu-sec" fill="currentColor" d="M8 2.15c.28 0 .54.16.66.41l1.55 3.14 3.46.5c.58.09.82.8.4 1.22l-2.51 2.44.59 3.45c.1.58-.51 1.02-1.03.75L8 12.43l-3.12 1.63c-.52.27-1.13-.17-1.03-.75l.59-3.45-2.51-2.44c-.42-.42-.18-1.13.4-1.22l3.46-.5 1.55-3.14c.12-.25.38-.41.66-.41Z"/><path fill="currentColor" d="M8 2.15c-.28 0-.54.16-.66.41L5.79 5.7l-3.46.5c-.58.09-.82.8-.4 1.22l2.51 2.44-.59 3.45c-.1.58.51 1.02 1.03.75L8 12.43Z"/>`,
+    gallery: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><rect x="1.25" y="4.25" width="10.25" height="9.75" rx="2.25" fill="black"/></mask></defs><rect class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" x="5" y="2" width="9" height="8.5" rx="2.25"/><rect fill="currentColor" x="2" y="5" width="9" height="8.5" rx="2.25"/>`,
+    pencil: `<path class="swc-iu-sec" fill="currentColor" d="m4.75 12.75 6.9-6.9-2.25-2.25-6.9 6.9-.5 2.75Z"/><path fill="currentColor" d="m10.15 2.85.8-.8a1.45 1.45 0 0 1 2.05 0l.95.95a1.45 1.45 0 0 1 0 2.05l-.8.8Z"/><path fill="currentColor" d="m2.5 10.5 2.25 2.25-2.75.5Z"/>`,
+    edit: `<path class="swc-iu-sec" fill="currentColor" d="m4.75 12.75 6.9-6.9-2.25-2.25-6.9 6.9-.5 2.75Z"/><path fill="currentColor" d="m10.15 2.85.8-.8a1.45 1.45 0 0 1 2.05 0l.95.95a1.45 1.45 0 0 1 0 2.05l-.8.8Z"/><path fill="currentColor" d="m2.5 10.5 2.25 2.25-2.75.5Z"/>`,
+    archive: `<rect class="swc-iu-sec" fill="currentColor" x="2.75" y="5.5" width="10.5" height="8.25" rx="1.75"/><rect fill="currentColor" x="1.75" y="2.25" width="12.5" height="3.25" rx="1.15"/><path d="M6.25 8.75h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    terminal: `<rect class="swc-iu-sec" fill="currentColor" x="1.75" y="2.75" width="12.5" height="10.5" rx="2.25"/><path d="m4.5 6.25 2.25 1.9L4.5 10.05M8.5 10.05h3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    sun: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="3.25"/><path d="M8 1.75v1.35M8 12.9v1.35M1.75 8h1.35M12.9 8h1.35M3.6 3.6l.95.95M11.45 11.45l.95.95M12.4 3.6l-.95.95M4.55 11.45l-.95.95" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    moon: `<path fill="currentColor" d="M12.9 10.25A5.5 5.5 0 1 1 5.75 3.1a4.35 4.35 0 0 0 7.15 7.15Z"/><path class="swc-iu-sec" fill="currentColor" d="m11.6 2.25.55 1.3 1.3.55-1.3.55-.55 1.3-.55-1.3-1.3-.55 1.3-.55Z"/>`,
+    arrowLeft: `<path d="M13 8H4m4-4L4 8l4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    arrowRight: `<path d="M3 8h9m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    list: `<circle class="swc-iu-sec" cx="3" cy="4.25" r="1.25" fill="currentColor"/><circle class="swc-iu-sec" cx="3" cy="8" r="1.25" fill="currentColor"/><circle class="swc-iu-sec" cx="3" cy="11.75" r="1.25" fill="currentColor"/><path d="M6 4.25h7.5M6 8h7.5M6 11.75h5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    toc: `<path class="swc-iu-sec" d="M5.75 10h7.5M5.75 13h4.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M2.75 4h10.5M2.75 7h10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    cube: `<path class="swc-iu-sec" fill="currentColor" d="M8 2.15 13.4 5.1v5.8L8 13.85 2.6 10.9V5.1Z"/><path fill="currentColor" d="M8 2.15 13.4 5.1 8 8.05 2.6 5.1Z"/><path d="M8 8.05v5.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    briefcase: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="5" width="12" height="8.75" rx="2"/><path d="M5.75 5V3.9c0-.64.51-1.15 1.15-1.15h2.2c.64 0 1.15.51 1.15 1.15V5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path fill="currentColor" d="M2 7c0-1.1.9-2 2-2h8c1.1 0 2 .9 2 2v1.6H2Z"/><rect x="6.85" y="7.75" width="2.3" height="1.75" rx=".6" fill="currentColor"/>`,
+    puzzle: `<path class="swc-iu-sec" fill="currentColor" d="M6.2 2.75h3.6v1.1a1.25 1.25 0 1 0 2.5 0v-1.1h.45A1.25 1.25 0 0 1 14 4v2.75h-1.1a1.25 1.25 0 1 0 0 2.5H14V12a1.25 1.25 0 0 1-1.25 1.25H9.8v-1.1a1.25 1.25 0 1 0-2.5 0v1.1H4A1.25 1.25 0 0 1 2.75 12V9.25h1.1a1.25 1.25 0 1 0 0-2.5h-1.1V4A1.25 1.25 0 0 1 4 2.75Z"/><circle cx="11.05" cy="3.85" r="1.2" fill="currentColor"/><circle cx="12.9" cy="8" r="1.2" fill="currentColor"/>`,
+    note: `<rect class="swc-iu-sec" fill="currentColor" x="3" y="2.25" width="10" height="11.5" rx="2"/><path d="M5.5 5.75h5M5.5 8.5h5M5.5 11.25h3.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    globe: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path d="M2.5 8h11M8 2.4c1.65 1.55 2.5 3.45 2.5 5.6S9.65 12.05 8 13.6C6.35 12.05 5.5 10.15 5.5 8S6.35 3.95 8 2.4Z" fill="none" stroke="currentColor" stroke-width="1.35"/>`,
+    monitor: `<rect class="swc-iu-sec" fill="currentColor" x="1.75" y="2.75" width="12.5" height="8.5" rx="2"/><path d="M5.5 13.75h5M8 11.25v2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    clock: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path d="M8 4.75V8l2.35 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    checkSquare: `<rect class="swc-iu-sec" fill="currentColor" x="2.25" y="2.25" width="11.5" height="11.5" rx="2.75"/><path d="m5.25 8.15 1.85 1.85 3.7-3.85" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    database: `<path class="swc-iu-sec" fill="currentColor" d="M3 4.25h10v7.5c0 1.25-2.24 2.25-5 2.25s-5-1-5-2.25Z"/><ellipse fill="currentColor" cx="8" cy="4.25" rx="5" ry="2.1"/><path d="M3 8.1c0 1.1 2.24 2 5 2s5-.9 5-2" fill="none" stroke="currentColor" stroke-width="1.4"/>`,
+    lock: `<path d="M5.25 7.25V5.25a2.75 2.75 0 0 1 5.5 0v2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect class="swc-iu-sec" fill="currentColor" x="2.75" y="7" width="10.5" height="6.75" rx="2"/><circle cx="8" cy="10.35" r="1.1" fill="currentColor"/>`,
+    shield: `<path class="swc-iu-sec" fill="currentColor" d="M8 2 13 3.9v3.95c0 3.05-1.95 5.2-5 6.15-3.05-.95-5-3.1-5-6.15V3.9Z"/><path d="m5.75 8.1 1.55 1.55 3.1-3.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    bulb: `<path class="swc-iu-sec" fill="currentColor" d="M8 2.25a4 4 0 0 0-2.45 7.15c.5.4.8.95.85 1.6h3.2c.05-.65.35-1.2.85-1.6A4 4 0 0 0 8 2.25Z"/><rect fill="currentColor" x="6.25" y="11" width="3.5" height="1.4" rx=".7"/><rect fill="currentColor" x="6.85" y="13" width="2.3" height="1.15" rx=".55"/>`,
+    plus: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path d="M8 5.25v5.5M5.25 8h5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    close: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path d="m5.85 5.85 4.3 4.3m0-4.3-4.3 4.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    mail: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="3.25" width="12" height="9.5" rx="2"/><path d="m2.75 4.75 5.25 3.9 5.25-3.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    message: `<path class="swc-iu-sec" fill="currentColor" d="M2.25 4.5C2.25 3.4 3.15 2.5 4.25 2.5h7.5c1.1 0 2 .9 2 2v5c0 1.1-.9 2-2 2H6.5L3.5 13.75V11.5h-.25a1 1 0 0 1-1-1Z"/><circle cx="5.6" cy="7" r=".95" fill="currentColor"/><circle cx="8" cy="7" r=".95" fill="currentColor"/><circle cx="10.4" cy="7" r=".95" fill="currentColor"/>`,
+    user: `<path class="swc-iu-sec" fill="currentColor" d="M2.75 13.75c0-2.6 2.35-4.4 5.25-4.4s5.25 1.8 5.25 4.4Z"/><circle cx="8" cy="5.35" r="2.85" fill="currentColor"/>`,
+    users: `<path class="swc-iu-sec" fill="currentColor" d="M1.75 13.75c0-2.3 1.95-3.9 4.35-3.9s4.35 1.6 4.35 3.9Z"/><circle cx="6.1" cy="5.75" r="2.45" fill="currentColor"/><circle class="swc-iu-sec" cx="11.35" cy="6.4" r="1.9" fill="currentColor"/><path fill="currentColor" d="M10.8 9.6c1.9-.1 3.45 1.25 3.45 3.4v.75h-2.3c-.05-1.45-.5-2.95-1.15-4.15Z"/>`,
+    trash: `<path class="swc-iu-sec" fill="currentColor" d="M3.75 5.75h8.5l-.65 6.75c-.1.85-.8 1.5-1.65 1.5H6.05c-.85 0-1.55-.65-1.65-1.5Z"/><rect fill="currentColor" x="2.5" y="3.75" width="11" height="1.75" rx=".85"/><path d="M6.25 3.75V3a1 1 0 0 1 1-1h1.5a1 1 0 0 1 1 1v.75M6.65 8v3.75M9.35 8v3.75" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>`,
+    image: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="3" width="12" height="10" rx="2.25"/><circle cx="5.5" cy="6.25" r="1.15" fill="currentColor"/><path fill="currentColor" d="M3.25 13 6.6 9.35a.8.8 0 0 1 1.15-.03l1.35 1.35 1.4-1.55a.8.8 0 0 1 1.2.02L14 11.75v.05c0 .66-.54 1.2-1.2 1.2Z"/>`,
+    chart: `<path class="swc-iu-sec" d="M2.75 3.25v9.5h10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect fill="currentColor" x="5" y="8.25" width="1.9" height="3.5" rx=".8"/><rect fill="currentColor" x="7.8" y="5.75" width="1.9" height="6" rx=".8"/><rect fill="currentColor" x="10.6" y="3.75" width="1.9" height="8" rx=".8"/>`,
+    eye: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="8" cy="8" r="2.8" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M8 3.5C4.1 3.5 1.75 8 1.75 8S4.1 12.5 8 12.5 14.25 8 14.25 8 11.9 3.5 8 3.5Z"/><circle cx="8" cy="8" r="1.85" fill="currentColor"/>`,
+    heart: `<path class="swc-iu-sec" fill="currentColor" d="M8 13.75S2.25 10.6 2.25 6.75A3.2 3.2 0 0 1 8 4.8a3.2 3.2 0 0 1 5.75 1.95c0 3.85-5.75 7-5.75 7Z"/><path fill="currentColor" d="M8 13.75S2.25 10.6 2.25 6.75A3.2 3.2 0 0 1 8 4.8Z"/>`,
+    box: `<rect class="swc-iu-sec" fill="currentColor" x="2.25" y="5" width="11.5" height="8.5" rx="1.75"/><path fill="currentColor" d="M5.75 3.25h4.5V5h-4.5Z"/><path d="M2.25 7.75h11.5M8 5v2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    table: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="3" width="12" height="10" rx="2"/><path fill="currentColor" d="M2 5c0-1.1.9-2 2-2h8c1.1 0 2 .9 2 2v1.6H2Z"/><path d="M2.5 9.6h11M6.25 6.6v6.15M9.75 6.6v6.15" fill="none" stroke="currentColor" stroke-width="1.35"/>`,
+    key: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="5.35" cy="10.35" r="1.35" fill="black"/></mask></defs><circle class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" cx="5.35" cy="10.35" r="3.2"/><path d="m7.7 8 5.45-5.45M11.1 4.6l1.75 1.75M9.5 6.2l1.45 1.45" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    zap: `<path class="swc-iu-sec" fill="currentColor" d="M9.15 2 3.25 8.85h4.1L6.2 14l6.55-7.15h-4.1Z"/><path fill="currentColor" d="M9.15 2 3.25 8.85h4.1L8.65 6.85Z"/>`,
+    cursor: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="m4.3 3.1 8.9 4.3-3.7 1.35 1.85 3.65-2.1 1.05-1.85-3.65-2.85 2.65Z" fill="black" stroke="black" stroke-width="1.3" stroke-linejoin="round"/></mask></defs><rect class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" x="2" y="2" width="9" height="7" rx="2.25"/><path fill="currentColor" d="m4.75 3.75 8.15 3.95-3.35 1.2 1.75 3.45-1.6.8-1.75-3.45-2.55 2.35Z"/>`,
+    reading: `<path class="swc-iu-sec" fill="currentColor" d="M2 4.25C2 3.42 2.72 2.8 3.54 2.9c1.62.2 3.16.72 4.06 1.5v8.85c-.9-.78-2.44-1.3-4.06-1.5-.82-.1-1.54-.72-1.54-1.55Z"/><path class="swc-iu-sec" fill="currentColor" d="M14 4.25c0-.83-.72-1.45-1.54-1.35-1.62.2-3.16.72-4.06 1.5v8.85c.9-.78 2.44-1.3 4.06-1.5.82-.1 1.54-.72 1.54-1.55Z"/><path fill="currentColor" d="M9.75 3.6h2.25v4.4l-1.12-.85-1.13.85Z"/>`,
+    ebook: `<rect class="swc-iu-sec" fill="currentColor" x="3" y="2.25" width="10" height="11.5" rx="2"/><path d="M5.5 5.25h5M5.5 7.75h5M5.5 10.25h3.25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="12.2" r=".85" fill="currentColor"/>`,
+    library: `<rect class="swc-iu-sec" fill="currentColor" x="2.5" y="2.75" width="2.8" height="10.25" rx=".8"/><rect fill="currentColor" x="6.4" y="2.75" width="2.8" height="10.25" rx=".8"/><path class="swc-iu-sec" fill="currentColor" d="m10.2 3.7 2.4-.6 2.15 9-2.45.65Z"/><path d="M2 13.5h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    article: `<rect class="swc-iu-sec" fill="currentColor" x="3" y="2.25" width="10" height="11.5" rx="2"/><path d="M5.5 5.5h5M5.5 7.75h3.25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><rect fill="currentColor" x="5.25" y="9.5" width="5.5" height="2.4" rx=".65"/>`,
+    callout: `<path class="swc-iu-sec" fill="currentColor" d="M2.25 4.5C2.25 3.4 3.15 2.5 4.25 2.5h7.5c1.1 0 2 .9 2 2v5c0 1.1-.9 2-2 2H6.5L3.5 13.75V11.5h-.25a1 1 0 0 1-1-1Z"/><path d="M8 4.85v2.65" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="9.55" r=".9" fill="currentColor"/>`,
+    draw: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="3" width="12" height="9" rx="2"/><path d="M4.5 9.4c1.2-2.6 2.3-2.6 3.2-.55s2 1.85 3.8-.15M5.5 13.75h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    link: `<path d="M6.8 9.2a2.6 2.6 0 0 0 3.7 0l2-2a2.6 2.6 0 0 0-3.7-3.7l-1 1M9.2 6.8a2.6 2.6 0 0 0-3.7 0l-2 2a2.6 2.6 0 0 0 3.7 3.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    more: `<circle cx="3.5" cy="8" r="1.2" fill="currentColor"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="12.5" cy="8" r="1.2" fill="currentColor"/>`,
+    logout: `<path class="swc-iu-sec" d="M6.5 3H4.25C3.55 3 3 3.55 3 4.25v7.5C3 12.45 3.55 13 4.25 13H6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="m9.75 5.25 2.75 2.75-2.75 2.75M12.5 8H6.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    minimize: `<path d="M6.25 2.75v3.5h-3.5M9.75 13.25v-3.5h3.5M6.25 6.25l-3.5-3.5M9.75 9.75l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    winMin: `<path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    winMax: `<rect x="3.25" y="3.25" width="9.5" height="9.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/>`,
+    winRestore: `<path class="swc-iu-sec" d="M6 3h5.25c.95 0 1.75.8 1.75 1.75V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="5.5" width="7.5" height="7.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/>`,
+    winClose: `<path d="m3.75 3.75 8.5 8.5m0-8.5-8.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    code: `<path d="m5.6 5-3 3 3 3m4.8-6 3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="swc-iu-sec" d="M9 3.5 7 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    refresh: `<path d="M13.25 3.5v3.25H10m2.75 0a5.3 5.3 0 1 0 .5 2.85" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    download: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="M8 2.5v6.9M5.1 6.75 8 9.65l2.9-2.9" fill="none" stroke="black" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><rect class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" x="2.25" y="8.5" width="11.5" height="5.25" rx="2"/><path d="M8 2.5v6.9M5.25 6.75 8 9.5l2.75-2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    upload: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="M8 10.25V3.1M5.1 5.85 8 2.95l2.9 2.9" fill="none" stroke="black" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><rect class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" x="2.25" y="8.5" width="11.5" height="5.25" rx="2"/><path d="M8 10.25V3.1M5.25 5.85 8 3.1l2.75 2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    import: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="M8 2.25v6.9M5.1 6.5 8 9.4l2.9-2.9" fill="none" stroke="black" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M2.25 8.5c0-.97.78-1.75 1.75-1.75h8c.97 0 1.75.78 1.75 1.75v3.25c0 1.1-.9 2-2 2h-7.5c-1.1 0-2-.9-2-2Z"/><path d="M8 2.25v6.9M5.25 6.5 8 9.25 10.75 6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    type: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="2.25" width="12" height="11.5" rx="2.75"/><path d="M4.85 5.5h6.3M8 5.5v5.5M6.5 11h3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    target: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="8" cy="8" r="3.45" fill="black"/></mask></defs><circle class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" cx="8" cy="8" r="5.75"/><circle cx="8" cy="8" r="2.2" fill="currentColor"/>`,
+    palette: `<path class="swc-iu-sec" fill="currentColor" d="M8 2.25a5.75 5.75 0 1 0 1.55 11.29c.7-.2.95-.95.6-1.56a1.35 1.35 0 0 1 1.15-2.03h1.05A1.65 1.65 0 0 0 14 8.3 6.05 6.05 0 0 0 8 2.25Z"/><circle cx="5.75" cy="6.25" r="1" fill="currentColor"/><circle cx="8.75" cy="5.25" r="1" fill="currentColor"/><circle cx="11.1" cy="7.25" r="1" fill="currentColor"/><circle cx="5.6" cy="9.5" r="1" fill="currentColor"/>`,
+    graduation: `<path class="swc-iu-sec" fill="currentColor" d="M4.25 7.5v3.15c0 1.15 1.75 2.1 3.75 2.1s3.75-.95 3.75-2.1V7.5L8 9.25Z"/><path fill="currentColor" d="M7.5 3.15a1.15 1.15 0 0 1 1 0l5.35 2.55a.55.55 0 0 1 0 1L8.5 9.25a1.15 1.15 0 0 1-1 0L2.15 6.7a.55.55 0 0 1 0-1Z"/><path d="M13.5 6.75v3.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    shapes: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><path d="M8 2.2 12.1 9.2H3.9Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/></mask></defs><circle class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" cx="5" cy="10.75" r="3"/><rect class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" x="8.25" y="8" width="5.5" height="5.5" rx="1.4"/><path fill="currentColor" d="M7.35 2.65a.75.75 0 0 1 1.3 0l2.9 4.95a.75.75 0 0 1-.65 1.15H5.1a.75.75 0 0 1-.65-1.15Z"/>`,
+    send: `<path class="swc-iu-sec" fill="currentColor" d="m13.65 2.35-4.3 11.15a.65.65 0 0 1-1.22-.05L6.8 9.2 13.65 2.35Z"/><path fill="currentColor" d="M13.65 2.35 2.5 6.65a.65.65 0 0 0 .05 1.22L6.8 9.2Z"/>`,
+    appWindow: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="2.5" width="12" height="11" rx="2.25"/><defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="4.5" cy="4.4" r=".75" fill="black"/><circle cx="6.85" cy="4.4" r=".75" fill="black"/></mask></defs><path fill="currentColor" mask="url(#__MID__)" d="M2 4.75C2 3.51 3.01 2.5 4.25 2.5h7.5C12.99 2.5 14 3.51 14 4.75V6.25H2Z"/>`,
+    scroll: `<path class="swc-iu-sec" fill="currentColor" d="M3.75 3.75c0-.97.78-1.75 1.75-1.75h6.5v9.5c0 1.38-1.12 2.5-2.5 2.5H3.75Z"/><path fill="currentColor" d="M10.5 2h1.75c.97 0 1.75.78 1.75 1.75v.75h-3.5V2ZM2 11.25h7.25v1c0 .97.78 1.75 1.75 1.75H4.25C3.01 14 2 12.99 2 11.75Z"/><path d="M6 5.75h3.75M6 8.25h2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    music: `<path class="swc-iu-sec" d="M6.25 11.25V4.2l6.5-1.45v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4.5" cy="11.5" r="2.1" fill="currentColor"/><circle cx="11" cy="10" r="2.1" fill="currentColor"/>`,
+    video: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="4" width="8.5" height="8" rx="2"/><path fill="currentColor" d="M10.5 6.85 13.1 5.2a.65.65 0 0 1 1 .55v4.5a.65.65 0 0 1-1 .55l-2.6-1.65Z"/>`,
+    book: `<rect class="swc-iu-sec" fill="currentColor" x="2.75" y="2" width="10.5" height="12" rx="2"/><path fill="currentColor" d="M2.75 4c0-1.1.9-2 2-2H5.8v12H4.75c-1.1 0-2-.9-2-2Z"/><path d="M7.75 5.5h3.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    flag: `<path class="swc-iu-sec" fill="currentColor" d="M4.25 2.75h7.6c.75 0 1.2.8.8 1.43l-1.45 2.32 1.45 2.32c.4.63-.05 1.43-.8 1.43h-7.6Z"/><path d="M4 2.5v11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    pin: `<path class="swc-iu-sec" fill="currentColor" d="M5.25 2.75h5.5l-.65 3.6 1.65 1.65v1.25H4.25V8l1.65-1.65Z"/><rect fill="currentColor" x="4.5" y="2" width="7" height="1.75" rx=".88"/><path d="M8 9.25V14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    map: `<path class="swc-iu-sec" fill="currentColor" d="M2 4.35c0-.5.33-.94.81-1.08L6 2.35v10.1l-2.75.85A1 1 0 0 1 2 12.35ZM10 3.55l2.75-.85A1 1 0 0 1 14 3.65v8c0 .5-.33.94-.81 1.08L10 13.65Z"/><path fill="currentColor" d="M6 2.35 10 3.55v10.1L6 12.45Z"/>`,
+    rocket: `<path class="swc-iu-sec" fill="currentColor" d="M5.4 9.5 3.1 10.6c-.45.22-.6.8-.3 1.2l1.4 1.4c.4.3.98.15 1.2-.3l1.1-2.3Z"/><defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="9.6" cy="6.4" r="1.3" fill="black"/></mask></defs><path fill="currentColor" mask="url(#__MID__)" d="M13.5 2.5c-3.1-.15-5.85 1.15-7.65 3.55L4.5 7.9l3.6 3.6 1.85-1.35c2.4-1.8 3.7-4.55 3.55-7.65Z"/>`,
+    languages: `<rect class="swc-iu-sec" fill="currentColor" x="2" y="2.25" width="7.25" height="7.25" rx="1.75"/><rect class="swc-iu-sec" fill="currentColor" x="6.75" y="6.5" width="7.25" height="7.25" rx="1.75"/><path d="M3.75 4.75h3.75M5.6 3.75v1c0 1.4-.65 2.4-1.75 3M5.3 5.8c.45.75 1.15 1.35 1.95 1.75M8.85 12l1.55-3.6L11.95 12M9.35 10.95h2.1" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>`,
+    camera: `<defs><mask id="__MID__" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16"><rect x="0" y="0" width="16" height="16" fill="white"/><circle cx="8" cy="8.75" r="2.85" fill="black"/></mask></defs><path class="swc-iu-sec" fill="currentColor" mask="url(#__MID__)" d="M2 6.5C2 5.4 2.9 4.5 4 4.5h1.2l.7-1.15c.2-.37.6-.6 1.02-.6h2.16c.42 0 .82.23 1.02.6l.7 1.15H12c1.1 0 2 .9 2 2v4.75c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2Z"/><circle cx="8" cy="8.75" r="1.85" fill="currentColor"/>`,
+    grid: `<rect fill="currentColor" x="2.25" y="2.25" width="5" height="5" rx="1.4"/><rect class="swc-iu-sec" fill="currentColor" x="8.75" y="2.25" width="5" height="5" rx="1.4"/><rect class="swc-iu-sec" fill="currentColor" x="2.25" y="8.75" width="5" height="5" rx="1.4"/><rect fill="currentColor" x="8.75" y="8.75" width="5" height="5" rx="1.4"/>`,
+    filter: `<path class="swc-iu-sec" fill="currentColor" d="M2.5 3.75h11l-4 4.75v4.35a.65.65 0 0 1-1.02.53l-1.6-1.15a.8.8 0 0 1-.38-.68V8.5Z"/><rect fill="currentColor" x="2" y="2.25" width="12" height="2.25" rx="1.12"/>`,
+    leaf: `<path class="swc-iu-sec" fill="currentColor" d="M13.5 2.5C8.5 2.5 3.75 5.25 3.5 10.6c-.04.85.65 1.55 1.5 1.5 5.35-.25 8.5-4.75 8.5-9.6Z"/><path d="M3 13.25c1.5-2.1 4.1-4.35 7.4-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    info: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path d="M8 7.5v3.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="5.15" r=".95" fill="currentColor"/>`,
+    alert: `<path class="swc-iu-sec" fill="currentColor" d="M6.85 3.1a1.32 1.32 0 0 1 2.3 0l4.6 8.15c.5.88-.14 2-1.15 2H3.4c-1.01 0-1.65-1.12-1.15-2Z"/><path d="M8 6.25v3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.35" r=".95" fill="currentColor"/>`,
+    wifi: `<path class="swc-iu-sec" d="M2.25 6.4a8.25 8.25 0 0 1 11.5 0M4.5 8.95a5 5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="12" r="1.35" fill="currentColor"/>`,
+    battery: `<rect class="swc-iu-sec" fill="currentColor" x="1.75" y="4.25" width="10.75" height="7.5" rx="2"/><rect fill="currentColor" x="3.5" y="6" width="5.25" height="4" rx="1"/><path d="M14 6.75v2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    cart: `<path class="swc-iu-sec" fill="currentColor" d="M4.25 4.5h9.1c.58 0 1 .56.83 1.12l-1.1 3.75a1.5 1.5 0 0 1-1.44 1.08H5.45Z"/><path d="M2 3h1.65l1.65 7.25h6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.1" cy="12.75" r="1.15" fill="currentColor"/><circle cx="11.15" cy="12.75" r="1.15" fill="currentColor"/>`,
+    card: `<rect class="swc-iu-sec" fill="currentColor" x="1.75" y="3.25" width="12.5" height="9.5" rx="2.25"/><path fill="currentColor" d="M1.75 5.75h12.5v2H1.75Z"/><rect fill="currentColor" x="3.75" y="9.5" width="3" height="1.5" rx=".75"/>`,
+    gift: `<rect class="swc-iu-sec" fill="currentColor" x="2.75" y="6.75" width="10.5" height="7" rx="1.75"/><rect fill="currentColor" x="2" y="4.75" width="12" height="2.4" rx="1"/><path d="M8 4.75v9M8 4.75H6.15a1.35 1.35 0 1 1 0-2.7c1.2 0 1.85 1.35 1.85 2.7Zm0 0h1.85a1.35 1.35 0 1 0 0-2.7c-1.2 0-1.85 1.35-1.85 2.7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    clipboard: `<rect class="swc-iu-sec" fill="currentColor" x="2.75" y="3.25" width="10.5" height="10.75" rx="2.25"/><rect fill="currentColor" x="5.5" y="2" width="5" height="2.5" rx="1.15"/><path d="M5.5 7.75h5M5.5 10.5h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    share: `<path class="swc-iu-sec" d="m5.5 7 5-2.6M5.5 9l5 2.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="4" cy="8" r="1.9" fill="currentColor"/><circle cx="11.75" cy="4" r="1.9" fill="currentColor"/><circle cx="11.75" cy="12" r="1.9" fill="currentColor"/>`,
+    compass: `<circle class="swc-iu-sec" fill="currentColor" cx="8" cy="8" r="5.75"/><path fill="currentColor" d="m10.7 5.3-1.45 3.95-3.95 1.45 1.45-3.95Z"/>`,
+    brain: `<path class="swc-iu-sec" fill="currentColor" d="M8.5 2.75a2.4 2.4 0 0 1 2.35 1.9 2.25 2.25 0 0 1 1.65 2.15c0 .7-.3 1.32-.8 1.75.4.45.65 1.04.65 1.7A2.4 2.4 0 0 1 9.95 12.65a1.45 1.45 0 0 1-1.45-1.45Z"/><path fill="currentColor" d="M7.5 2.75a2.4 2.4 0 0 0-2.35 1.9A2.25 2.25 0 0 0 3.5 6.8c0 .7.3 1.32.8 1.75-.4.45-.65 1.04-.65 1.7a2.4 2.4 0 0 0 2.4 2.4 1.45 1.45 0 0 0 1.45-1.45Z"/>`,
+    highlighter: `<path class="swc-iu-sec" fill="currentColor" d="m9.6 2.55 3.85 3.85-5.65 5.65L3.95 8.2Z"/><path fill="currentColor" d="m3.95 8.2 3.85 3.85-2.1.75-2.5-.5Z"/><path d="M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`,
+    headphones: `<path class="swc-iu-sec" d="M2.75 9.25V8a5.25 5.25 0 0 1 10.5 0v1.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect fill="currentColor" x="2" y="8.25" width="3" height="5" rx="1.4"/><rect fill="currentColor" x="11" y="8.25" width="3" height="5" rx="1.4"/>`,
+    paperclip: `<path class="swc-iu-sec" d="m11.8 6.85-4.7 4.7a2.75 2.75 0 0 1-3.9-3.9l5.3-5.3a1.9 1.9 0 0 1 2.7 2.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="m11.2 5.05-4.65 4.65a1.05 1.05 0 0 1-1.5-1.5l4.1-4.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`
+};
+
+const PACKS = ["line", "solid", "duo", "duomin", "pixel", "hand", "pastel", "color", "noline"];
+const PACK_LABEL = {
+    line: "线性描边素材", solid: "面性实心素材", duo: "双色层次素材", duomin: "双阶极简素材",
+    pixel: "像素风素材", hand: "手绘风素材", pastel: "轻彩描边素材", color: "实心手绘素材", noline: "无描线手绘素材"
+};
 let _handSeq = 0;
 
 /* ------------------------------------------------------------------ *
@@ -692,21 +1222,27 @@ let _handSeq = 0;
 const KNOWN = {
     "swc-project-hub": "briefcase",
     "swc-gallery": "gallery",
+    "swc-homepage": "home",
+    "swc-reader": "bookOpen",
+    "siyuan-plugin-reader": "reading",
+    "siyuan-sireader": "ebook",
+    "siyuan-embed-excalidraw": "draw",
+    "siyuan-plugin-callout-enhance": "callout",
+    "siyuan-plugin-asset-management": "box",
     "ai-title-siyuan": "type",
     "auto-favicon": "bookmark",
     "button-in-siyuan": "cursor",
-    "highlight-search": "search",
+    "highlight-search": "highlighter",
     "pagescape": "layers",
     "pinch": "target",
     "siyuan-auto-directory": "list",
     "siyuan-deco": "palette",
     "siyuan-exam": "graduation",
     "siyuan-excali-studio": "shapes",
-    "siyuan-floating-toc-plugin": "list",
+    "siyuan-floating-toc-plugin": "toc",
     "siyuan-importer": "import",
     "siyuan-jsdraw-plugin": "pencil",
     "siyuan-lumina": "note",
-    "siyuan-plugin-asset-management": "archive",
     "siyuan-plugin-imgreeditor": "image",
     "siyuan-plugin-publisher": "send",
     "siyuan-plugin-unsplash-cover": "image",
@@ -715,9 +1251,10 @@ const KNOWN = {
     "siyuan-plugins-index": "list",
     "siyuan-power-buttons": "zap",
     "siyuan-database-landscape-scrollbar": "scroll",
+    "siyuan_database_landscape_scrollbar": "scroll",
     "some-settings-siyuan": "settings",
     "sy-imgcompression": "minimize",
-    "sy-progressive-plugin": "bookOpen",
+    "sy-progressive-plugin": "brain",
     "simple search": "search",
     "link-icon": "link",
     "syplugin-image-pin-preview": "eye"
@@ -756,8 +1293,38 @@ const NATIVE_DOCK = {
     globalGraph: ["全局关系图", "globe"],
     backlink: ["反向链接", "link"]
 };
+// Windows 标题栏三枚系统按钮（最小化 / 最大化·还原 / 关闭）：由 Electron 原生覆盖层绘制，
+// 不是 DOM 节点；这里用合成的 sys:win:* 目标接入逐项管理，实际图标由插件在右上角覆盖层里自绘
+const WIN_CONTROLS = [
+    { role: "min", key: "winMin", label: "最小化" },
+    { role: "max", key: "winMax", label: "最大化" },
+    { role: "restore", key: "winRestore", label: "还原" },
+    { role: "close", key: "winClose", label: "关闭窗口" }
+];
+// 个别窗口按钮取消勾选、但仍需隐藏其他原生符号时，用 10px 细线还原 Windows 原生字形
+const WIN_NATIVE_GLYPH = {
+    min: `<svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" style="fill:none;stroke:currentColor"><path d="M1 7h8"/></svg>`,
+    max: `<svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" style="fill:none;stroke:currentColor"><rect x="1" y="1" width="8" height="8" rx=".6"/></svg>`,
+    restore: `<svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" style="fill:none;stroke:currentColor"><path d="M2.6 2.6h5v5"/><rect x="1" y="3.4" width="5.6" height="5.6" rx=".5"/></svg>`,
+    close: `<svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" style="fill:none;stroke:currentColor"><path d="M1 1l8 8M9 1L1 9"/></svg>`
+};
 
 const RULES = [
+    [/toc|大纲/, "toc"],
+    [/highlighter|highlight|高亮|荧光/, "highlighter"],
+    [/callout|提示框|标注/, "callout"],
+    [/epub|ebook|电子书|sireader/, "ebook"],
+    [/reading|reader|阅读|书房/, "reading"],
+    [/brain|progressive|渐进|学习|记忆/, "brain"],
+    [/article|文章|资讯/, "article"],
+    [/library|书架|书库/, "library"],
+    [/table|表格/, "table"],
+    [/resource|asset|资源包|资产/, "box"],
+    [/bulb|灯泡|灵感/, "bulb"],
+    [/shield|盾牌|安全/, "shield"],
+    [/key|钥匙|密钥/, "key"],
+    [/headphone|耳机|听书/, "headphones"],
+    [/paperclip|附件|嵌入/, "paperclip"],
     [/mail|邮箱|envelope/, "mail"],
     [/message|消息|聊天|chat/, "message"],
     [/users|成员|团队|team/, "users"],
@@ -782,7 +1349,7 @@ const RULES = [
     [/favicon|书签/, "bookmark"],
     [/button|按钮/, "cursor"],
     [/search|搜索|查找/, "search"],
-    [/outline|toc|大纲/, "list"],
+    [/outline/, "list"],
     [/directory|目录|index|索引/, "list"],
     [/deco|装饰|美化|主题|theme|外观|样式/, "palette"],
     [/excalidraw/, "shapes"],
@@ -796,7 +1363,7 @@ const RULES = [
     [/scroll|滚动/, "scroll"],
     [/setting|设置/, "settings"],
     [/compress|压缩/, "minimize"],
-    [/progress|渐进|学习|read|阅读/, "bookOpen"],
+    [/progress|read/, "bookOpen"],
     [/pin|悬浮预览/, "eye"],
     [/ai|gpt|copilot|assistant|助手|智能/, "sparkles"],
     [/calendar|日历|日程/, "calendar"],
@@ -806,7 +1373,7 @@ const RULES = [
     [/chart|统计|看板|stats/, "chart"],
     [/clock|timer|计时|时间/, "clock"],
     [/code|代码|snippet/, "code"],
-    [/database|数据库|表格/, "database"],
+    [/database|数据库/, "database"],
     [/folder|文件夹|树/, "folder"],
     [/music|音乐|音频/, "music"],
     [/video|视频/, "video"],
@@ -886,8 +1453,10 @@ function esc(v) {
 function sigOf(key, conf) {
     if (conf.pack === "solid") return `${key}|solid`;
     if (conf.pack === "duo") return `${key}|duo`;
+    if (conf.pack === "duomin") return `${key}|duomin`;
     if (conf.pack === "pixel") return `${key}|pixel`;
     if (conf.pack === "hand") return `${key}|hand`;
+    if (conf.pack === "pastel") return `${key}|pastel`;
     if (conf.pack === "color") return `${key}|color`;
     if (conf.pack === "noline") return `${key}|noline`;
     return `${key}|${conf.stroke}|${conf.round ? 1 : 0}`;
@@ -895,7 +1464,7 @@ function sigOf(key, conf) {
 
 function solidIconSvg(key) {
     const def = SOLID_ICONS[key] || SOLID_ICONS[DEFAULT_ICON];
-    const mid = `iu-sm-${key}`;
+    const mid = `iu-sm-${key}-${++_handSeq}`;
     // 实心素材：用 mask 把细节镂空成透明负形（白=保留，黑=挖空，r=挖空后补回的实心）
     return `<svg data-iu-svg="1" data-iu-pack="solid" data-iu-key="${key}" data-iu-sig="${key}|solid" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:none">` +
         `<defs><mask id="${mid}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">` +
@@ -939,7 +1508,9 @@ function handTilt(key) {
     return (h % 9) - 4; // -4° ~ 4° 固定小倾角，手画的不规整感
 }
 function handFilter(id, seed, bf, sc, oct) {
-    return `<filter id="${id}" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="${bf}" numOctaves="${oct}" seed="${seed}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="${sc}" xChannelSelector="R" yChannelSelector="G"/></filter>`;
+    // 用 userSpaceOnUse 固定滤镜区域：纯水平/垂直的细线包围盒高度或宽度为 0，
+    // 若按默认 objectBoundingBox 取百分比，滤镜区域会退化成 0 导致整枚图标不显示
+    return `<filter id="${id}" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><feTurbulence type="fractalNoise" baseFrequency="${bf}" numOctaves="${oct}" seed="${seed}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="${sc}" xChannelSelector="R" yChannelSelector="G"/></filter>`;
 }
 function handIconSvg(key) {
     const def = ICONS[key] || ICONS[DEFAULT_ICON];
@@ -981,11 +1552,29 @@ function nolineHandIconSvg(key) {
         `</g></svg>`;
 }
 
+function pastelIconSvg(key) {
+    const line = ICONS[key] || ICONS[DEFAULT_ICON];
+    const solid = SOLID_ICONS[key] || SOLID_ICONS[DEFAULT_ICON];
+    const pair = HAND_PAIR[key] || ["blue", "gold"];
+    const col = PASTEL_COLOR[pair[0]] || PASTEL_COLOR.blue;
+    return `<svg data-iu-svg="1" data-iu-pack="pastel" data-iu-key="${key}" data-iu-sig="${key}|pastel" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:none">` +
+        `<g fill="${col}" stroke="${col}" opacity="0.26" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">${handRecolor(solid.b, col)}</g>` +
+        `<g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${line[1]}</g></svg>`;
+}
+
+function duominIconSvg(key) {
+    const d16 = DUOMIN_16[key] || DUOMIN_16[DEFAULT_ICON];
+    const body = d16.indexOf("__MID__") >= 0 ? d16.replace(/__MID__/g, `iu-dm-${++_handSeq}`) : d16;
+    return `<svg data-iu-svg="1" data-iu-pack="duomin" data-iu-key="${key}" data-iu-sig="${key}|duomin" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:none">${body}</svg>`;
+}
+
 function iconSvg(key, conf) {
     if (conf.pack === "solid") return solidIconSvg(key);
     if (conf.pack === "duo") return duoIconSvg(key);
+    if (conf.pack === "duomin") return duominIconSvg(key);
     if (conf.pack === "pixel") return pixelIconSvg(key);
     if (conf.pack === "hand") return handIconSvg(key);
+    if (conf.pack === "pastel") return pastelIconSvg(key);
     if (conf.pack === "color") return colorHandIconSvg(key);
     if (conf.pack === "noline") return nolineHandIconSvg(key);
     const def = ICONS[key] || ICONS[DEFAULT_ICON];
@@ -1014,6 +1603,19 @@ class SwcIconUnify extends Plugin {
         this._targets = [];
         this._lastListSig = "";
         this._query = "";
+        // Windows 标题栏窗口按钮覆盖层（最小化 / 最大化·还原 / 关闭）
+        this._winLayer = null;
+        this._winLayerSig = "";
+        this._winObs = null;
+        this._winGeom = null;
+        this._winSyncTimer = 0;
+        this._winCtx = null;
+        this._winSupportedCache = undefined;
+        this._winMask = false;
+        this._winAppliedSig = "";
+        this._winPatchedOk = false;
+        this._winIpc = null;
+        this._winLastApply = 0;
 
         let saved = null;
         try {
@@ -1068,6 +1670,7 @@ class SwcIconUnify extends Plugin {
         document.removeEventListener("keydown", this._onKeydown, true);
         this._closePicker();
         this.restoreAll();
+        this._teardownWin();
         this._panel = null;
         // 关闭前把最新配置落盘，避免防抖期间丢改动
         try {
@@ -1088,6 +1691,7 @@ class SwcIconUnify extends Plugin {
         this._obs2 = new MutationObserver(() => this.scheduleSweep());
         this._obs2.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme-mode"] });
 
+        this._setupWinObservers();
         this.sweep();
         // 其他插件可能在各自的 onload 末尾才挂图标，补扫几次兜底
         [80, 300, 800, 1800, 3500].forEach((ms) => {
@@ -1131,13 +1735,20 @@ class SwcIconUnify extends Plugin {
         if (!this.app) return;
         if (!this.conf.enabled) {
             this.restoreAll();
+            this._syncWinControls();
             this._refreshPanel();
             return;
         }
         this._dockMap = null;
         // 同步按钮的状态全写在它自身的属性上（use 的 xlink:href / aria-busy / class），单独盯着它
         const syncEl = document.getElementById("barSync");
-        if (syncEl) this._watchSync(syncEl);
+        if (syncEl) {
+            this._watchSync(syncEl);
+        } else if (this._syncObs) {
+            this._syncObs.disconnect();
+            this._syncObs = null;
+            this._syncEl = null;
+        }
         const desired = new Set();
         const want = (el, key) => {
             this._apply(el, key);
@@ -1175,7 +1786,275 @@ class SwcIconUnify extends Plugin {
         Array.from(this._applied).forEach((el) => {
             if (!desired.has(el)) this._restoreEl(el);
         });
+        this._syncWinControls();
         this._refreshPanel();
+    }
+
+    /* ---------- Windows 标题栏窗口按钮（最小化 / 最大化·还原 / 关闭） ---------- */
+
+    _winSupported() {
+        if (this._winSupportedCache !== undefined) return this._winSupportedCache;
+        let ok = false;
+        try {
+            const body = document.body;
+            const isWin = body && (body.classList.contains("body--win32") || body.classList.contains("body--windows"));
+            if (isWin && navigator.windowControlsOverlay && window.require) {
+                const remote = window.require("@electron/remote");
+                const win = remote && remote.getCurrentWindow && remote.getCurrentWindow();
+                if (win && typeof win.setTitleBarOverlay === "function") {
+                    this._winCtx = { remote, win };
+                    ok = true;
+                }
+            }
+        } catch (e) {
+            ok = false;
+        }
+        this._winSupportedCache = ok;
+        return ok;
+    }
+
+    _winMaskNeeded() {
+        if (!this.conf.enabled || !this.conf.native) return false;
+        return WIN_CONTROLS.some((w) => !this._isExcluded("sys:win:" + w.role));
+    }
+
+    _winWcoVisible() {
+        try {
+            const wco = navigator.windowControlsOverlay;
+            if (!wco || !wco.visible) return false;
+            if (document.body.classList.contains("body--fullscreen")) return false;
+            const r = wco.getTitlebarAreaRect();
+            return !!(r && r.height > 0 && (window.innerWidth - (r.x + r.width)) > 1);
+        } catch (e) {
+            return false;
+        }
+    }
+
+    _winRect() {
+        try {
+            return navigator.windowControlsOverlay.getTitlebarAreaRect();
+        } catch (e) {
+            return null;
+        }
+    }
+
+    _winHeightCss() {
+        try {
+            const r = navigator.windowControlsOverlay && navigator.windowControlsOverlay.getTitlebarAreaRect();
+            if (r && r.height > 0) return r.height;
+        } catch (e) { /* 继续按顶栏高度兜底 */ }
+        const tb = document.getElementById("toolbar");
+        const h = tb ? tb.getBoundingClientRect().height : 0;
+        if (h > 0) return h;
+        return document.body.classList.contains("body--toolbar-hide") ? 42 : 32;
+    }
+
+    _winToolbarColor() {
+        const tb = document.getElementById("toolbar");
+        const item = tb ? tb.querySelector(".toolbar__item") : null;
+        try {
+            return getComputedStyle(item || tb || document.body).color || "#808080";
+        } catch (e) {
+            return "#808080";
+        }
+    }
+
+    _winHeightDip() {
+        let zoom = 1;
+        try {
+            const e = window.require("electron");
+            if (e && e.webFrame && typeof e.webFrame.getZoomFactor === "function") zoom = e.webFrame.getZoomFactor() || 1;
+        } catch (err) { /* 默认 1 */ }
+        return Math.max(1, Math.round(this._winHeightCss() * zoom));
+    }
+
+    _patchWinIpc() {
+        try {
+            const ipc = window.require("electron").ipcRenderer;
+            if (!ipc) return false;
+            if (!ipc.__swcIuWinPatch) {
+                const orig = ipc.send;
+                const winGlobal = window;
+                const wrapper = function (channel, data) {
+                    try {
+                        if (winGlobal.__swcIuWinMask && channel === "siyuan-cmd" && data && data.cmd === "setTitleBarOverlay") {
+                            // 插件接管窗口按钮期间，把思源前端算出的符号色统一改成全透明，保留下面的原生命中区
+                            return orig.call(this, channel, Object.assign({}, data, { symbolColor: "rgba(0,0,0,0)" }));
+                        }
+                    } catch (e) { /* 交回原 send */ }
+                    return orig.apply(this, arguments);
+                };
+                ipc.send = wrapper;
+                ipc.__swcIuWinPatch = { orig, wrapper };
+            }
+            this._winIpc = ipc;
+            return true;
+        } catch (e) {
+            return false;
+        }
+    }
+
+    _unpatchWinIpc() {
+        const ipc = this._winIpc;
+        this._winIpc = null;
+        try {
+            const patch = ipc && ipc.__swcIuWinPatch;
+            if (patch && ipc.send === patch.wrapper) {
+                ipc.send = patch.orig;
+                delete ipc.__swcIuWinPatch;
+            }
+        } catch (e) { /* 忽略还原失败 */ }
+    }
+
+    _applyWinOverlay(on) {
+        if (!this._winCtx) return;
+        try {
+            const height = this._winHeightDip();
+            const symbolColor = on ? "rgba(0,0,0,0)" : this._winToolbarColor();
+            const sig = `${on ? 1 : 0}|${symbolColor}|${height}`;
+            const now = Date.now();
+            if (this._winPatchedOk && this._winAppliedSig === sig) return;
+            if (!this._winPatchedOk && on && now - this._winLastApply < 250) return;
+            this._winCtx.win.setTitleBarOverlay({ color: "#00000000", symbolColor, height });
+            this._winAppliedSig = sig;
+            this._winLastApply = now;
+        } catch (e) { /* 窗口可能正在销毁 */ }
+    }
+
+    _disableWinMask() {
+        try {
+            if (!this._winCtx) return;
+            window.__swcIuWinMask = false;
+            if (!this._winMask) return;
+            this._winMask = false;
+            this._winAppliedSig = "";
+            this._applyWinOverlay(false);
+        } catch (e) { /* 忽略 */ }
+    }
+
+    _isWinMaximized() {
+        try {
+            const w = this._winCtx && this._winCtx.win;
+            if (w && typeof w.isMaximized === "function" && w.isMaximized()) return true;
+        } catch (e) { /* 继续看 body 类 */ }
+        return document.body.classList.contains("body--maximize");
+    }
+
+    _ensureWinLayer() {
+        if (this._winLayer && this._winLayer.isConnected) return this._winLayer;
+        const el = document.createElement("div");
+        el.className = "swc-iu-win";
+        el.setAttribute("aria-hidden", "true");
+        document.body.appendChild(el);
+        this._winLayer = el;
+        this._winLayerSig = "";
+        return el;
+    }
+
+    _teardownWinOverlay() {
+        if (this._winLayer) {
+            this._winLayer.remove();
+            this._winLayer = null;
+        }
+        this._winLayerSig = "";
+    }
+
+    _renderWinLayer(rect) {
+        const layer = this._ensureWinLayer();
+        if (!layer) return;
+        const x = Math.max(0, rect.x + rect.width);
+        const w = Math.max(0, window.innerWidth - x);
+        layer.style.display = "flex";
+        layer.style.left = x + "px";
+        layer.style.top = Math.max(0, rect.y) + "px";
+        layer.style.width = w + "px";
+        layer.style.height = rect.height + "px";
+        layer.style.color = this._winToolbarColor();
+        const maximized = this._isWinMaximized();
+        const roles = ["min", maximized ? "restore" : "max", "close"];
+        const sig = JSON.stringify([roles, this.conf.pack, this.conf.stroke, !!this.conf.round, this.conf.excluded, this.conf.overrides]);
+        if (sig === this._winLayerSig) return;
+        this._winLayerSig = sig;
+        const styleConf = { pack: this.conf.pack, stroke: this.conf.stroke, round: this.conf.round };
+        layer.innerHTML = roles.map((role) => {
+            const key = "sys:win:" + role;
+            const on = !this._isExcluded(key);
+            let glyph;
+            if (on) {
+                const auto = (WIN_CONTROLS.find((c) => c.role === role) || {}).key || DEFAULT_ICON;
+                const ov = this.conf.overrides[key];
+                glyph = iconSvg(ov && ICONS[ov] ? ov : auto, styleConf);
+            } else {
+                glyph = WIN_NATIVE_GLYPH[role] || "";
+            }
+            return `<span class="swc-iu-winbtn${on ? "" : " is-native"}" data-win="${role}">${glyph}</span>`;
+        }).join("");
+    }
+
+    _syncWinControls() {
+        if (!this._winSupported()) {
+            this._teardownWinOverlay();
+            return;
+        }
+        if (!this._winMaskNeeded()) {
+            this._disableWinMask();
+            this._teardownWinOverlay();
+            return;
+        }
+        this._winPatchedOk = this._patchWinIpc();
+        window.__swcIuWinMask = true;
+        this._winMask = true;
+        this._applyWinOverlay(true);
+        if (!this._winWcoVisible()) {
+            if (this._winLayer) this._winLayer.style.display = "none";
+            return;
+        }
+        const rect = this._winRect();
+        if (rect) this._renderWinLayer(rect);
+    }
+
+    scheduleWinSync() {
+        if (this._winSyncTimer) return;
+        this._winSyncTimer = setTimeout(() => {
+            this._winSyncTimer = 0;
+            if (this.app) this._syncWinControls();
+        }, 30);
+    }
+
+    _setupWinObservers() {
+        if (!this._winSupported()) return;
+        if (!this._winObs) {
+            this._winObs = new MutationObserver(() => this.scheduleWinSync());
+            this._winObs.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+            this._winObs.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style"] });
+            this._winGeom = () => this.scheduleWinSync();
+            window.addEventListener("resize", this._winGeom);
+            try {
+                navigator.windowControlsOverlay.addEventListener("geometrychange", this._winGeom);
+            } catch (e) { /* 部分版本只支持 ongeometrychange */ }
+        }
+        this._syncWinControls();
+    }
+
+    _teardownWin() {
+        if (this._winObs) {
+            this._winObs.disconnect();
+            this._winObs = null;
+        }
+        if (this._winSyncTimer) {
+            clearTimeout(this._winSyncTimer);
+            this._winSyncTimer = 0;
+        }
+        if (this._winGeom) {
+            window.removeEventListener("resize", this._winGeom);
+            try {
+                navigator.windowControlsOverlay.removeEventListener("geometrychange", this._winGeom);
+            } catch (e) { /* 忽略 */ }
+            this._winGeom = null;
+        }
+        this._disableWinMask();
+        this._teardownWinOverlay();
+        this._unpatchWinIpc();
     }
 
     _watchSync(el) {
@@ -1255,6 +2134,11 @@ class SwcIconUnify extends Plugin {
     }
 
     _nativeAutoKey(key, el) {
+        if (key.startsWith("sys:win:")) {
+            const role = key.slice("sys:win:".length);
+            const hit = WIN_CONTROLS.find((w) => w.role === role);
+            return hit ? hit.key : DEFAULT_ICON;
+        }
         if (key === "sys:topbar:barSync") return this._nativeSyncKey(el);
         if (key === "sys:topbar:barMode") return this._nativeModeKey(el);
         if (key.startsWith("sys:topbar:")) {
@@ -1425,7 +2309,7 @@ class SwcIconUnify extends Plugin {
             <div class="swc-iu-master">
                 <div class="swc-iu-master__txt">
                     <div class="swc-iu-master__t">启用图标替换</div>
-                    <div class="swc-iu-master__s">把其他插件与思源原生在顶栏、Dock 上的图标统一成同一套黑白线条</div>
+                    <div class="swc-iu-master__s">把其他插件与思源原生在顶栏、Dock（以及 Windows 窗口按钮）上的图标统一成同一套图标</div>
                 </div>
                 <button type="button" class="swc-iu-sw" data-act="master" role="switch" aria-checked="true"><i></i></button>
             </div>
@@ -1452,7 +2336,7 @@ class SwcIconUnify extends Plugin {
             <div class="swc-iu-packbar">
                 <span class="swc-iu-lab">图标素材</span>
                 <div class="swc-iu-seg" data-act="pack" role="group" aria-label="图标素材">
-                    <button type="button" data-v="line">线性</button><button type="button" data-v="solid">面性</button><button type="button" data-v="duo">双色</button><button type="button" data-v="pixel">像素</button><button type="button" data-v="hand">手绘</button><button type="button" data-v="color">实心手绘</button><button type="button" data-v="noline">无描线</button>
+                    <button type="button" data-v="line">线性</button><button type="button" data-v="solid">面性</button><button type="button" data-v="duo">双色</button><button type="button" data-v="duomin">双阶极简</button><button type="button" data-v="pixel">像素</button><button type="button" data-v="hand">手绘</button><button type="button" data-v="pastel">轻彩描边</button><button type="button" data-v="color">实心手绘</button><button type="button" data-v="noline">无描线</button>
                 </div>
             </div>
             <div class="swc-iu-listhead">
@@ -1463,7 +2347,7 @@ class SwcIconUnify extends Plugin {
                 </div>
             </div>
             <div class="swc-iu-list"></div>
-            <div class="swc-iu-foot">改动即时生效并自动保存；七套素材（线性描边 / 面性实心 / 双色层次 / 像素风 / 手绘风 / 实心手绘 / 无描线手绘）中，除「实心手绘」「无描线手绘」自带彩色外，其余为黑白单色、颜色跟随思源主题文字色。取消勾选、关闭范围或停用本插件后，对应图标会自动还原。</div>
+            <div class="swc-iu-foot">改动即时生效并自动保存；九套素材（线性描边 / 面性实心 / 双色层次 / 双阶极简 / 像素风 / 手绘风 / 轻彩描边 / 实心手绘 / 无描线手绘）中，「轻彩描边」「实心手绘」「无描线手绘」自带彩色，其余为黑白单色、颜色跟随思源主题文字色。取消勾选、关闭范围或停用本插件后，对应图标会自动还原。</div>
         `;
 
         this._panel = {
@@ -1590,7 +2474,7 @@ class SwcIconUnify extends Plugin {
             const extra = Array.from(t.titles).filter((x) => x && x !== t.disp);
             const titles = extra.slice(0, 2).join(" / ");
             const sub = isNative
-                ? `思源原生 · ${t.surfaces.has("topbar") ? "顶栏" : "Dock"}`
+                ? `思源原生 · ${t.surfaces.has("win") ? "窗口按钮" : (t.surfaces.has("topbar") ? "顶栏" : "Dock")}`
                 : `${esc(t.name)}${titles ? " · " + esc(titles) : ""}`;
             return `<div class="swc-iu-row${t.excluded ? " is-excluded" : ""}${isNative ? " is-native" : ""}" data-name="${esc(t.name)}">
                 <button type="button" class="swc-iu-check" role="switch" aria-checked="${t.excluded ? "false" : "true"}" title="${t.excluded ? "点击恢复替换" : "点击不替换"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="fill:none;stroke:currentColor" aria-hidden="true"><path d="M5.5 12.5l4.2 4.2 8.8-9.2"/></svg></button>
@@ -1674,6 +2558,18 @@ class SwcIconUnify extends Plugin {
             };
             nativeArr.push(finish(t, this._nativeAutoKey(key, el)));
         });
+        if (this._winSupported()) {
+            WIN_CONTROLS.forEach((w) => {
+                const key = "sys:win:" + w.role;
+                const t = {
+                    name: key, kind: "native", surfaces: new Set(["win"]),
+                    titles: new Set(["窗口按钮"]), disp: w.label
+                };
+                const ft = finish(t, w.key);
+                ft.filter += " 窗口 按钮 标题栏 windows";
+                nativeArr.push(ft);
+            });
+        }
         return pluginArr.concat(nativeArr);
     }
 

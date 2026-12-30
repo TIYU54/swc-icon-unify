@@ -595,6 +595,7 @@ html[data-theme-mode="dark"] .swc-iu-picker {
 }
 
 /* 总开关关闭：其余设置整体退灰、不可点 */
+.swc-iu.is-off .swc-iu-packbar,
 .swc-iu.is-off .swc-iu-cards,
 .swc-iu.is-off .swc-iu-listhead,
 .swc-iu.is-off .swc-iu-list,
@@ -896,13 +897,12 @@ html[data-theme-mode="dark"] .swc-iu-picker {
     align-content: center;
 }
 
-/* ---------- 图标素材（七套素材横排整行，独立卡片条，不挤在左卡里） ---------- */
+/* ---------- 图标素材（九套素材自适应排列，窄屏自动折行不挤压） ---------- */
 .swc-iu-packbar {
     display: flex;
     align-items: center;
     gap: 10px;
     width: 100%;
-    margin-top: 10px;
     padding: 7px 14px;
     border: 1px solid var(--iu-line);
     border-radius: 14px;
@@ -918,17 +918,35 @@ html[data-theme-mode="dark"] .swc-iu-picker {
 .swc-iu-packbar .swc-iu-seg {
     flex: 1 1 auto;
     min-width: 0;
-    height: 34px;
-    padding: 2px;
-    justify-content: space-between;
+    height: auto;
+    min-height: 34px;
+    padding: 3px;
+    gap: 2px;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    justify-content: flex-start;
 }
 
 .swc-iu-packbar .swc-iu-seg > button {
     flex: 1 1 auto;
-    height: 30px;
+    height: 28px;
     min-width: 0;
-    padding: 0 6px;
-    font-size: 12.5px;
+    padding: 0 8px;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.swc-iu-packbar .swc-iu-seg > button + button::before {
+    display: none;
+}
+
+/* 双阶极简素材的次级层透明度（浅色 38% / 深色 40%） */
+svg[data-iu-pack="duomin"] .swc-iu-sec {
+    opacity: 0.38;
+}
+
+html[data-theme-mode="dark"] svg[data-iu-pack="duomin"] .swc-iu-sec {
+    opacity: 0.40;
 }
 
 @media (max-width: 560px) {
@@ -940,7 +958,7 @@ html[data-theme-mode="dark"] .swc-iu-picker {
         flex-basis: 100%;
     }
     .swc-iu-packbar .swc-iu-seg > button {
-        padding: 0 2px;
+        padding: 0 6px;
         font-size: 12px;
     }
 }
@@ -959,4 +977,39 @@ html[data-theme-mode="dark"] .swc-iu-picker {
 
 .swc-iu.is-solid .swc-iu-stylecard .swc-iu-card__b {
     pointer-events: none;
+}
+
+/* Windows 标题栏窗口按钮统一图标覆盖层（仅视觉，点击仍由 Electron 原生命中区处理） */
+.swc-iu-win {
+    position: fixed;
+    z-index: 20;
+    display: flex;
+    align-items: stretch;
+    box-sizing: border-box;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-app-region: no-drag;
+    overflow: hidden;
+}
+
+.swc-iu-winbtn {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.swc-iu-winbtn > svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+    flex: 0 0 auto;
+}
+
+.swc-iu-winbtn.is-native > svg {
+    width: 10px;
+    height: 10px;
 }

@@ -2,9 +2,9 @@
 
 **One clean icon language for SiYuan.**
 
-Swap the icons of other plugins and SiYuan's own top bar & dock buttons in one click: **91 hand-crafted icons × 7 packs**, from minimal line icons to two-tone hand-drawn sets — batch switch, live apply, restore anytime.
+Swap the icons of other plugins, SiYuan's own top bar & dock buttons and the Windows title-bar buttons in one click: **111 hand-crafted icons × 7 packs**, from minimal line icons to two-tone hand-drawn sets — batch switch, live apply, restore anytime.
 
-- **Seven packs, one click**: Line / Solid / Duotone / Pixel / Hand-drawn / Solid hand-drawn / No-line hand-drawn, 91 icons each
+- **Seven packs, one click**: Line / Solid / Duotone / Pixel / Hand-drawn / Solid hand-drawn / No-line hand-drawn, 111 icons each
 - **Three line styles**: Thin / Standard / Bold with uniform round caps and joins
 - **Zero-config auto matching**: new plugins and native buttons are picked up automatically; neutral cube fallback, always overridable
 - **Per-item control**: toggle, pick an icon, or restore auto for every plugin and native icon
@@ -35,10 +35,11 @@ Swap the icons of other plugins and SiYuan's own top bar & dock buttons in one c
 | --- | --- |
 | Plugin top bar icons | Icon buttons other plugins registered via `addTopBar` |
 | Plugin dock icons | Icon buttons other plugins registered via `addDock` |
-| Native (system) icons | SiYuan's own top bar buttons (sync, daily note, flash cards, back / forward, plugins, command palette, search, zoom, appearance mode, exit, more…) and native dock items (file, outline, inbox, bookmark, tag, agent chat, graph, global graph, backlink…) |
+| Native (system) icons | SiYuan's own top bar buttons (sync, daily note, flash cards, back / forward, plugins, command palette, search, zoom, appearance mode, exit, more…) and native dock items (file, outline, inbox, bookmark, tag, agent chat, graph, global graph, backlink…); on Windows desktop this also covers the title-bar minimize / maximize·restore / close buttons |
 
 - Only standard plugin buttons are touched; custom-HTML buttons (`data-topbar-custom`) are left alone
 - Among native buttons, the **main menu** (the text "siyuan" button) is left untouched; the **sync button** now follows the state the kernel writes: ok → cloud-check, error → cloud-error, off → cloud-off, pending → clock, idle → cloud, and yields to the native spinner while syncing
+- **Windows title-bar buttons**: the minimize / maximize·restore / close buttons follow the `System icons` scope and the active pack, and can be picked or skipped individually in the settings list; native clicking, hover, snap layouts, double-click maximize and tooltips are preserved, and the middle icon switches automatically between maximize and restore
 - Newly installed / late-registered / hot-reloaded plugin buttons and new native SiYuan buttons are detected and replaced automatically
 - Non-destructive: the original button DOM is never rewritten; a class hides the original icon and an overlaid `svg` is inserted. Saving layouts, switching themes and clicking the original buttons keep working
 
@@ -69,9 +70,9 @@ Each row is one plugin or one native SiYuan icon; the scope card at the top togg
 
 - Checkbox: untick to keep that item unchanged
 - Preview: the icon currently in effect
-- Scope tags: `Top bar` / `Dock` / `Top bar · Dock`; native rows carry a `Native` tag and the subtitle `SiYuan native · Top bar / Dock`
+- Scope tags: `Top bar` / `Dock` / `Top bar · Dock`; native rows carry a `Native` tag and the subtitle `SiYuan native · Top bar / Dock / Window buttons`
 - Mode: `Auto` (matched by name) / `Custom` (manually picked)
-- **Choose icon**: opens the 91-icon picker
+- **Choose icon**: opens the 111-icon picker
   - Picking an icon saves it as a custom override and applies immediately
   - "Restore auto match" returns to automatic matching
 
@@ -106,9 +107,9 @@ Alternatively, unzip `swc-icon-unify.zip` into `data/plugins/` and do the same.
 
 To fine-tune any item, just pick an icon for it in the list.
 
-### The 91 built-in icons
+### The 111 built-in icons
 
-Cube, briefcase, gallery, image, search, type, bookmark, cursor, layers, target, list, palette, graduation, shapes, pencil, import, note, archive, send, app window, home, zap, scroll, sliders, minimize, book open, sparkles, calendar, check square, file text, bot, chart, clock, code, database, folder, music, video, book, tag, link, bell, eye, star, flag, pin, map, rocket, sun, languages, lock, heart, globe, terminal, camera, user, grid, filter, cloud, cloud check, cloud error, cloud off, leaf, arrow left, arrow right, more, moon, monitor, puzzle, logout, graph, mail, message, users, download, upload, trash, edit, plus, close, info, alert, wifi, battery, cart, card, gift, clipboard, refresh, share, compass.
+Cube, briefcase, gallery, image, search, type, bookmark, cursor, layers, target, list, palette, graduation, shapes, pencil, import, note, archive, send, app window, home, zap, scroll, sliders, minimize, book open, sparkles, calendar, check square, file text, bot, chart, clock, code, database, folder, music, video, book, tag, link, bell, eye, star, flag, pin, map, rocket, sun, languages, lock, heart, globe, terminal, camera, user, grid, filter, cloud, cloud check, cloud error, cloud off, leaf, arrow left, arrow right, more, moon, monitor, puzzle, logout, graph, mail, message, users, download, upload, trash, edit, plus, close, info, alert, wifi, battery, cart, card, gift, clipboard, refresh, share, compass, win minimize, win maximize, win restore, win close, library, reading, article, ebook, brain, callout, highlighter, toc, draw, box, table, bulb, shield, key, headphones, paperclip.
 
 ## Configuration
 
@@ -127,14 +128,15 @@ Saved to `data/storage/petal/swc-icon-unify/swc-icon-unify.json` on first change
   "excluded": ["swc-icon-unify"],  // plugin package names or native keys to skip
   "overrides": {            // per-item icon: plugin package name / native key -> icon key
     "siyuan-plugin-unsplash-cover": "rocket",
-    "sys:topbar:barSearch": "rocket"
+    "sys:topbar:barSearch": "rocket",
+    "sys:win:close": "winClose"
   }
 }
 ```
 
 - Plugin keys are package names (e.g. `swc-gallery`)
-- Native keys are `sys:topbar:<button id>` (e.g. `sys:topbar:barSearch`) or `sys:dock:<data-type>` (e.g. `sys:dock:file`)
-- Values are any of the 91 icon keys (`cube`, `briefcase`, `gallery`, `rocket`…), written automatically when you pick in the panel
+- Native keys are `sys:topbar:<button id>` (e.g. `sys:topbar:barSearch`), `sys:dock:<data-type>` (e.g. `sys:dock:file`), or Windows window buttons `sys:win:<min|max|restore|close>`
+- Values are any of the 111 icon keys (`cube`, `briefcase`, `gallery`, `rocket`…), written automatically when you pick in the panel
 
 ## Implementation notes
 
@@ -143,13 +145,17 @@ Saved to `data/storage/petal/swc-icon-unify/swc-icon-unify.json` on first change
 - Replacement is overlay-based: add `swc-iu-el` to the button, hide the original icon via CSS, prepend an `svg[data-iu-svg]`; restore removes only our SVG and the class. The original DOM stays intact (the kernel reads `use` `xlink:href` when saving layout and rewrites it for sync / theme changes)
 - Plugin top bar ownership is resolved from `id="plugin_<pkg>:<id>"`; plugin dock ownership from each plugin instance's `docks` keys; remaining top bar / dock icons are treated as SiYuan native icons
 - Generated SVGs set inline `fill:none; stroke:currentColor` so SiYuan's global `svg{fill:currentColor}` does not fill the line icons
+- Windows title-bar buttons are not DOM nodes — Electron draws them in the native Window Controls Overlay. The plugin sets the native symbol color to transparent via `setTitleBarOverlay` (keeping the native hit areas and hover feedback), then paints the minimize / maximize·restore / close icons in an overlay at the top-right following the active pack; it also rewrites SiYuan's own `setTitleBarOverlay` symbol color while active, refreshes on theme / focus / maximize changes, and restores the native symbol color and removes the overlay on disable or uninstall
 
 ## Compatibility
 
 - SiYuan v3.0.0+, desktop / browser-desktop
 - Verified on SiYuan v3.9.0 macOS (light theme "Savor"): plugin and native top bar / dock icons replaced, settings panel (native group + native search) and picker work, config auto-saves, restore-auto and toggles work; sync button switches state icons (ok / error / off / pending / cloud) and lets the native spinner show while syncing; main menu untouched; clicking original buttons (including the appearance mode popover) works
+- Verified on SiYuan v3.9.1 Windows: the title-bar minimize / maximize·restore / close buttons are replaced with the active pack icons, the settings panel lists four new rows (Minimize / Maximize / Restore / Close window), and disabling the plugin restores the native glyphs; native clicking, hover, double-click maximize and other behaviors are unaffected (on close-button hover the native red highlight with white glyph briefly covers the custom icon)
 
 ## Changelog
+
+- **v1.12.0**: Windows title-bar buttons support — the minimize / maximize·restore / close buttons now use the active icon pack, painted in an overlay beneath the native hit areas so clicking, hover, snap layouts and double-click maximize keep working; added four settings rows (Minimize / Maximize / Restore / Close window) with per-item picking and skipping; added 4 companion icons (win minimize / win maximize / win restore / win close) across all seven packs with two-tone pairings for the colored hand-drawn packs; icon library grows from 91 to 111 (4 window controls + 16 new plugin/utility icons: library, reading, article, ebook, brain, callout, highlighter, toc, draw, box, table, bulb, shield, key, headphones, paperclip), and automatic matching now gives reader / TOC / Excalidraw / callout / asset plugins distinct icons instead of sharing one
 
 - **v1.11.0**: native Sync button support — `barSync` is no longer skipped and now follows the state the kernel writes (ok → cloud-check, error → cloud-error, off → cloud-off, pending → clock, idle → cloud), yielding to the native spinner while syncing; added 3 companion icons (cloud-check / cloud-error / cloud-off) across all seven packs (line / solid / duotone / pixel / hand-drawn / solid hand-drawn / no-line hand-drawn) with two-tone pairings for the colored hand-drawn packs; icon library grows from 88 to 91
 
